@@ -15,7 +15,7 @@ from werkzeug.exceptions import HTTPException
 
 from modules import demo
 from modules.azure import Azure, ServiceError
-from modules.masking import mask
+from modules.masking import mask, strip_masks
 from modules.pipeline import MESSAGES, Pipeline
 from modules.store import connect, initialize
 
@@ -101,7 +101,7 @@ def create_app(config=None, services=None, classifier=None):
         if version == "B" and classifier is None:
             return error("classifier_unavailable", "버전 B 분류기가 연결되지 않았습니다.", 503)
         question = mask(raw)
-        if not any(char.isalnum() for char in question.replace("[REDACTED]", "")):
+        if not any(char.isalnum() for char in strip_masks(question)):
             return error("invalid_question", "개인정보를 제외한 질문을 입력해 주세요.", 400)
 
         request_id = uuid4().hex
