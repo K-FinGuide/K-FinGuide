@@ -7,7 +7,7 @@ from unittest.mock import patch
 from app import create_app
 from modules.azure import Azure, ServiceError
 from modules.demo import Demo, classify
-from modules.masking import mask
+from modules.masking import MASK_TOKEN, mask
 
 
 class TracedDemo(Demo):
@@ -65,13 +65,13 @@ class BackendTests(unittest.TestCase):
         sample = "M12345678"
         data = self.ask(f"My passport number is {sample}. How do I open an account?").json
         self.assertEqual(data["status"], "answered")
-        self.assertIn("[REDACTED]", self.services.calls[0][1][0])
+        self.assertRegex(self.services.calls[0][1][0], MASK_TOKEN)
         self.assertNotIn(sample, repr(self.services.calls))
         self.assertNotIn(sample, repr(self.client.get("/api/history").json))
         for value in ("외국인등록번호 900101-5123456", "계좌번호 123-456-789012",
                       "전화번호 010-1234-5678", "password is testPass!"):
             with self.subTest(value=value):
-                self.assertIn("[REDACTED]", mask(value))
+                self.assertRegex(mask(value), MASK_TOKEN)
                 self.assertNotEqual(mask(value), value)
 
     def test_tc04_version_b_blocks_before_search(self):
