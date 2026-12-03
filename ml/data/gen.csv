@@ -1,0 +1,573 @@
+﻿seed_id,label,lang,text
+A001,account,en,"I don't have my ARC yet, can I still open a bank account?"
+A001,account,vi,Chưa có thẻ người nước ngoài thì có mở tài khoản ngân hàng được không ạ?
+A001,account,zh,还没拿到外国人登录证，能先开银行账户吗？
+A001,account,ru,"У меня ещё нет ID-карты иностранца, можно открыть счёт в банке?"
+A002,account,en,Is a passport alone enough to open an account?
+A002,account,vi,Chỉ có hộ chiếu thôi thì mở tài khoản được không?
+A002,account,zh,只带护照可以开户吗？
+A002,account,ru,Можно открыть счёт только по паспорту?
+A003,account,en,What documents do foreigners need to open a bank account in Korea?
+A003,account,vi,Người nước ngoài mở tài khoản ở Hàn cần giấy tờ gì vậy?
+A003,account,zh,外国人在韩国开户需要准备哪些材料？
+A003,account,ru,Какие документы нужны иностранцу для открытия счёта в Корее?
+A004,account,en,I just arrived in Korea a week ago. Can I open a bank account already?
+A004,account,vi,"Mình mới sang Hàn được một tuần, mở tài khoản được chưa?"
+A004,account,zh,我才来韩国一周，现在可以开户吗？
+A004,account,ru,Я приехал в Корею неделю назад. Уже можно открыть банковский счёт?
+A005,account,en,I'm an international student. Do I need a certificate of enrollment to open an account?
+A005,account,vi,"Em là du học sinh, mở tài khoản có cần giấy chứng nhận đang học không ạ?"
+A005,account,zh,我是留学生，开户需要在读证明吗？
+A005,account,ru,Я иностранный студент. Нужна ли справка с места учёбы для открытия счёта?
+A006,account,en,Which type of account should I open to get my salary from my company?
+A006,account,vi,Để nhận lương từ công ty thì nên mở loại tài khoản nào?
+A006,account,zh,公司要给我发工资，我应该开什么样的账户？
+A006,account,ru,"Какой счёт открыть, чтобы получать зарплату от компании?"
+A007,account,en,Can I open an account online through the bank app without visiting a branch?
+A007,account,vi,Có thể mở tài khoản online qua app mà không cần ra ngân hàng không?
+A007,account,zh,可以不去网点，直接在银行APP上开户吗？
+A007,account,ru,"Можно открыть счёт онлайн через приложение банка, не приходя в отделение?"
+A008,account,en,can foreigners sign up for mobile banking apps?
+A008,account,vi,Người nước ngoài có đăng ký ngân hàng di động trên điện thoại được không?
+A008,account,zh,外国人能注册手机银行吗？
+A008,account,ru,Иностранцы могут подключить мобильный банкинг?
+A009,account,en,Do I get a debit card at the same time when I open my account?
+A009,account,vi,Mở tài khoản xong có được làm thẻ ghi nợ luôn không?
+A009,account,zh,开户的时候能同时办借记卡吗？
+A009,account,ru,Дебетовую карту выдают сразу при открытии счёта?
+A010,account,en,How long does it take to get my debit card?
+A010,account,vi,Làm thẻ ghi nợ mất mấy ngày vậy?
+A010,account,zh,借记卡办下来要几天？
+A010,account,ru,Сколько дней делается дебетовая карта?
+A011,account,en,can i get a card?
+A011,account,vi,Mình làm thẻ được không?
+A011,account,zh,我可以办卡吗？
+A011,account,ru,можно сделать карту?
+A012,account,en,Do I have to go to the bank in person to sign up for internet banking?
+A012,account,vi,Đăng ký internet banking có phải ra tận ngân hàng không?
+A012,account,zh,开通网银必须本人去银行吗？
+A012,account,ru,"Чтобы подключить интернет-банкинг, обязательно идти в банк лично?"
+A013,account,en,"My account says it's a ""limited account."" What does that mean?"
+A013,account,vi,"Tài khoản của mình bị ghi là tài khoản giới hạn hạn mức, vậy là sao?"
+A013,account,zh,我的账户显示是“限额账户”，这是什么意思？
+A013,account,ru,У меня счёт отображается как «счёт с ограниченным лимитом». Что это значит?
+A014,account,en,What do I need to remove the transfer limit on my account?
+A014,account,vi,Muốn gỡ giới hạn chuyển tiền trên tài khoản thì cần những gì?
+A014,account,zh,解除账户转账限额需要什么材料？
+A014,account,ru,"Что нужно, чтобы снять ограничение по переводам на счёте?"
+A015,account,en,Will my bank account be frozen if my ARC expires?
+A015,account,vi,Thẻ cư trú hết hạn thì tài khoản có bị khóa không?
+A015,account,zh,外国人登录证过期了，账户会被冻结吗？
+A015,account,ru,"Если срок действия ID-карты иностранца истечёт, мой счёт заблокируют?"
+A016,account,en,Is there a branch with English-speaking staff where I can open an account?
+A016,account,vi,Có chi nhánh nào có nhân viên nói tiếng Anh để mở tài khoản không?
+A016,account,zh,有没有会说英语的职员的网点可以开户？
+A016,account,ru,"Есть ли отделение с англоговорящими сотрудниками, где можно открыть счёт?"
+A017,account,en,I don't have a Korean phone number yet. Can I still open an account?
+A017,account,vi,Chưa có số điện thoại Hàn thì mở tài khoản được không?
+A017,account,zh,没有韩国手机号也能开户吗？
+A017,account,ru,У меня пока нет корейского номера телефона. Можно открыть счёт?
+A018,account,en,Do I need proof of address to open an account?
+A018,account,vi,Mở tài khoản có cần giấy xác nhận địa chỉ không?
+A018,account,zh,开户需要地址证明吗？
+A018,account,ru,Нужно ли подтверждение адреса для открытия счёта?
+A019,account,en,I forgot my bank account PIN. What should I do?
+A019,account,vi,"Mình quên mật khẩu tài khoản rồi, phải làm sao?"
+A019,account,zh,我忘了存折密码，怎么办？
+A019,account,ru,Я забыл пин-код от счёта. Что делать?
+A020,account,en,Where can I get an OTP device for banking?
+A020,account,vi,Lấy OTP ngân hàng ở đâu vậy?
+A020,account,zh,银行的OTP在哪里办理？
+A020,account,ru,Где получить OTP для банка?
+A021,account,en,Should I close my account before I leave Korea?
+A021,account,vi,Trước khi về nước có cần đóng tài khoản không?
+A021,account,zh,回国前需要注销银行账户吗？
+A021,account,ru,Нужно ли закрывать счёт перед отъездом из Кореи?
+A022,account,en,Can I use my Korean debit card to pay overseas?
+A022,account,vi,Thẻ ghi nợ Hàn Quốc của mình có thanh toán ở nước ngoài được không?
+A022,account,zh,外国人办的借记卡在国外也能刷吗？
+A022,account,ru,Можно ли расплачиваться корейской дебетовой картой за границей?
+A023,account,en,My account application was rejected. Why might that be?
+A023,account,vi,"Mình bị từ chối mở tài khoản, lý do có thể là gì?"
+A023,account,zh,我申请开户被拒了，可能是什么原因？
+A023,account,ru,Мне отказали в открытии счёта. В чём может быть причина?
+A024,account,en,Can a foreigner open two bank accounts?
+A024,account,vi,Người nước ngoài mở được hai tài khoản không?
+A024,account,zh,外国人可以开两个账户吗？
+A024,account,ru,Может ли иностранец открыть два банковских счёта?
+A025,account,en,Is there a fee to open an account?
+A025,account,vi,Mở tài khoản có mất phí không?
+A025,account,zh,开户要手续费吗？
+A025,account,ru,Открытие счёта платное?
+A026,account,en,I'm on an E-9 visa. Can I open a bank account?
+A026,account,vi,Mình visa E-9 thì có mở tài khoản ngân hàng được không?
+A026,account,zh,我是E-9签证，可以开银行账户吗？
+A026,account,ru,У меня виза E-9. Могу я открыть банковский счёт?
+A027,account,en,Can I get a debit card with a transit card function?
+A027,account,vi,Có làm được thẻ ghi nợ có chức năng thẻ giao thông không?
+A027,account,zh,能办带交通卡功能的借记卡吗？
+A027,account,ru,Можно сделать дебетовую карту с функцией транспортной карты?
+A028,account,en,Is there a fee for withdrawing cash at an ATM with my debit card?
+A028,account,vi,Rút tiền ở ATM bằng thẻ ghi nợ có mất phí không?
+A028,account,zh,用借记卡在ATM取钱要手续费吗？
+A028,account,ru,Есть ли комиссия за снятие наличных в банкомате по дебетовой карте?
+A029,account,en,How do I get a certificate for internet banking?
+A029,account,vi,Làm chứng thư số để dùng internet banking như thế nào?
+A029,account,zh,网银证书怎么申请？
+A029,account,ru,Как получить сертификат для интернет-банкинга?
+A030,account,en,Identity verification keeps failing on the bank app.
+A030,account,vi,App ngân hàng cứ xác minh danh tính thất bại hoài.
+A030,account,zh,银行APP的实名认证一直失败。
+A030,account,ru,Проверка личности в банковском приложении всё время не проходит.
+A031,account,en,Can I open an account in my child's name?
+A031,account,vi,Có mở tài khoản đứng tên con mình được không?
+A031,account,zh,可以用孩子的名字开户吗？
+A031,account,ru,Можно открыть счёт на имя ребёнка?
+A032,account,en,Can I open an account with a domestic residence report card?
+A032,account,vi,Dùng thẻ đăng ký cư trú trong nước mở tài khoản được không?
+A032,account,zh,用居所申报证可以开户吗？
+A032,account,ru,Можно открыть счёт с удостоверением о регистрации места проживания в Корее?
+A033,account,en,Can I make a reservation before going to the bank to open an account?
+A033,account,vi,Có đặt lịch trước khi ra ngân hàng mở tài khoản được không?
+A033,account,zh,去银行开户前可以先预约吗？
+A033,account,ru,"Можно записаться заранее, чтобы открыть счёт в банке?"
+A034,account,en,How do I print a copy of my bankbook?
+A034,account,vi,Làm sao để in bản sao sổ tài khoản?
+A034,account,zh,存折复印件怎么打印？
+A034,account,ru,Как распечатать копию сберегательной книжки?
+A035,account,en,How do I check my balance in the app?
+A035,account,vi,Kiểm tra số dư trên app thế nào vậy?
+A035,account,zh,在APP上怎么查余额？
+A035,account,ru,Как проверить баланс в приложении?
+S001,savings,en,Can foreigners open an installment savings account?
+S001,savings,vi,Người nước ngoài có gửi tiết kiệm góp hàng tháng được không?
+S001,savings,zh,外国人可以办零存整取吗？
+S001,savings,ru,Могут ли иностранцы открыть накопительный вклад с ежемесячными взносами?
+S002,savings,en,Are there any savings products just for foreigners?
+S002,savings,vi,Có sản phẩm tiết kiệm nào dành riêng cho người nước ngoài không?
+S002,savings,zh,有专门给外国人的储蓄产品吗？
+S002,savings,ru,Есть ли сберегательные продукты только для иностранцев?
+S003,savings,en,What's the current interest rate on fixed deposits?
+S003,savings,vi,Lãi suất tiền gửi có kỳ hạn bây giờ là bao nhiêu?
+S003,savings,zh,现在定期存款利率是多少？
+S003,savings,ru,Какая сейчас процентная ставка по срочным вкладам?
+S004,savings,en,what's the interest rate?
+S004,savings,vi,Lãi suất bao nhiêu vậy?
+S004,savings,zh,利率是多少？
+S004,savings,ru,какая процентная ставка?
+S005,savings,en,What's the minimum monthly amount for an installment savings account?
+S005,savings,vi,Gửi tiết kiệm góp thì tối thiểu mỗi tháng bao nhiêu?
+S005,savings,zh,零存整取每个月最少存多少？
+S005,savings,ru,Какая минимальная сумма ежемесячного взноса по накопительному вкладу?
+S006,savings,en,Can I still join a savings plan if its maturity is later than my visa expiration?
+S006,savings,vi,Nếu ngày đáo hạn tiết kiệm dài hơn hạn visa thì có được gửi không?
+S006,savings,zh,如果储蓄到期日比签证到期还晚，能办吗？
+S006,savings,ru,"Можно ли открыть вклад, если срок его окончания позже, чем истекает моя виза?"
+S007,savings,en,"If I cancel my 1-year savings halfway, what happens to the interest?"
+S007,savings,vi,Tiết kiệm 1 năm mà rút giữa chừng thì tiền lãi tính sao?
+S007,savings,zh,一年期的储蓄中途取出来，利息怎么算？
+S007,savings,ru,"Если закрыть годовой вклад досрочно, что будет с процентами?"
+S008,savings,en,What's the difference between a deposit and an installment savings account?
+S008,savings,vi,Gửi tiết kiệm một lần và tiết kiệm góp khác nhau thế nào?
+S008,savings,zh,定期存款和零存整取有什么区别？
+S008,savings,ru,Чем отличается срочный вклад от накопительного?
+S009,savings,en,"Can you recommend a savings plan where I put in 100,000 won a month?"
+S009,savings,vi,Gợi ý giúp mình gói tiết kiệm góp mỗi tháng 100 nghìn won với.
+S009,savings,zh,推荐一个每月存10万韩元的储蓄产品吧
+S009,savings,ru,"Посоветуйте накопительный вклад, куда можно вносить по 100 000 вон в месяц."
+S010,savings,en,Will I lose money if I cancel my savings before going back home?
+S010,savings,vi,Về nước mà tất toán tiết kiệm trước hạn thì có bị thiệt không?
+S010,savings,zh,回国前把储蓄解约会亏吗？
+S010,savings,ru,"Я потеряю деньги, если закрою вклад перед возвращением на родину?"
+S011,savings,en,Is interest on deposits taxed?
+S011,savings,vi,Tiền lãi tiết kiệm có bị đánh thuế không?
+S011,savings,zh,存款利息要交税吗？
+S011,savings,ru,Проценты по вкладам облагаются налогом?
+S012,savings,en,Are there savings products with preferential rates for foreign workers?
+S012,savings,vi,Có sản phẩm tiết kiệm lãi suất ưu đãi cho lao động nước ngoài không?
+S012,savings,zh,有没有针对外国劳工的优惠利率产品？
+S012,savings,ru,Есть ли вклады с льготной ставкой для иностранных работников?
+S013,savings,en,"With a flexible savings account, can I deposit money whenever I want?"
+S013,savings,vi,Tiết kiệm tự do thì muốn gửi lúc nào cũng được hả?
+S013,savings,zh,自由存的储蓄可以随时存钱吗？
+S013,savings,ru,На свободный накопительный счёт можно вносить деньги в любое время?
+S014,savings,en,Does a fixed deposit renew automatically when it matures?
+S014,savings,vi,Tiền gửi có kỳ hạn đến hạn có tự động gia hạn không?
+S014,savings,zh,定期存款到期会自动续存吗？
+S014,savings,ru,Срочный вклад автоматически продлевается после окончания срока?
+S015,savings,en,Can I sign up for a savings account through the app?
+S015,savings,vi,Có thể mở sổ tiết kiệm qua app không?
+S015,savings,zh,能用APP办储蓄吗？
+S015,savings,ru,Можно оформить вклад через приложение?
+S016,savings,en,Are foreigners' deposits protected by deposit insurance too?
+S016,savings,vi,Tiền gửi của người nước ngoài có được bảo hiểm tiền gửi không?
+S016,savings,zh,外国人的存款也受存款保险保护吗？
+S016,savings,ru,Вклады иностранцев тоже застрахованы?
+S017,savings,en,Can international students open a fixed deposit?
+S017,savings,vi,Du học sinh có gửi tiết kiệm có kỳ hạn được không?
+S017,savings,zh,留学生可以存定期吗？
+S017,savings,ru,Иностранные студенты могут открыть срочный вклад?
+S018,savings,en,How can I check when my savings will mature?
+S018,savings,vi,Làm sao xem ngày đáo hạn sổ tiết kiệm?
+S018,savings,zh,怎么查储蓄的到期日？
+S018,savings,ru,Как узнать дату окончания вклада?
+S019,savings,en,"Do you have short-term savings, like 6 months?"
+S019,savings,vi,Có gói tiết kiệm ngắn hạn 6 tháng không?
+S019,savings,zh,有六个月的短期储蓄吗？
+S019,savings,ru,"Есть краткосрочные вклады, например на 6 месяцев?"
+S020,savings,en,Do I get a higher savings rate if I use overseas remittance often?
+S020,savings,vi,Nếu hay chuyển tiền ra nước ngoài thì lãi suất tiết kiệm có cao hơn không?
+S020,savings,zh,经常用海外汇款的话，储蓄利率会更高吗？
+S020,savings,ru,"Если я часто делаю переводы за границу, мне дадут повышенную ставку по вкладу?"
+S021,savings,en,Can I make a deposit in US dollars?
+S021,savings,vi,Có gửi tiết kiệm bằng đô la được không?
+S021,savings,zh,可以存美元存款吗？
+S021,savings,ru,Можно открыть вклад в долларах?
+S022,savings,en,What's the interest on a foreign currency deposit?
+S022,savings,vi,Tiền gửi ngoại tệ lãi bao nhiêu?
+S022,savings,zh,外币存款利息多少？
+S022,savings,ru,Какой процент по валютному вкладу?
+S023,savings,en,When do I receive the interest on my savings?
+S023,savings,vi,Khi nào thì nhận được tiền lãi tiết kiệm?
+S023,savings,zh,储蓄的利息什么时候到账？
+S023,savings,ru,Когда начисляются проценты по вкладу?
+S024,savings,en,What happens if I miss one month of my savings payment?
+S024,savings,vi,Nếu một tháng không đóng tiền tiết kiệm thì sao?
+S024,savings,zh,有一个月没存进去会怎么样？
+S024,savings,ru,"Что будет, если один месяц не внести деньги на накопительный вклад?"
+S025,savings,en,Do I need my ARC to open a fixed deposit too?
+S025,savings,vi,Gửi tiết kiệm cũng cần thẻ người nước ngoài à?
+S025,savings,zh,存定期也需要外国人登录证吗？
+S025,savings,ru,Для оформления срочного вклада тоже нужна ID-карта иностранца?
+S026,savings,en,Can foreigners join tax-free savings plans?
+S026,savings,vi,Người nước ngoài có tham gia tiết kiệm miễn thuế được không?
+S026,savings,zh,外国人能办免税储蓄吗？
+S026,savings,ru,Могут ли иностранцы открыть вклад без налога на проценты?
+S027,savings,en,Can foreigners apply for youth savings accounts?
+S027,savings,vi,Người nước ngoài có đăng ký tiết kiệm dành cho thanh niên được không?
+S027,savings,zh,外国人可以申请青年储蓄吗？
+S027,savings,ru,Могут ли иностранцы подать заявку на молодёжный накопительный вклад?
+S028,savings,en,What's the minimum amount for a fixed deposit?
+S028,savings,vi,Gửi tiết kiệm có kỳ hạn tối thiểu bao nhiêu tiền?
+S028,savings,zh,定期存款最低要存多少？
+S028,savings,ru,Какая минимальная сумма для срочного вклада?
+S029,savings,en,How do I set up automatic transfers to my savings account?
+S029,savings,vi,Cài đặt tự động chuyển tiền vào sổ tiết kiệm như thế nào?
+S029,savings,zh,储蓄怎么设置自动转账？
+S029,savings,ru,Как настроить автоматический перевод на накопительный вклад?
+S030,savings,en,Is there a penalty for withdrawing a deposit early?
+S030,savings,vi,Rút tiền gửi trước hạn có bị phạt phí không?
+S030,savings,zh,存款提前取出有手续费吗？
+S030,savings,ru,Есть ли штраф за досрочное снятие вклада?
+S031,savings,en,Where does the money go when my savings matures?
+S031,savings,vi,Tiết kiệm đáo hạn thì tiền chuyển vào đâu?
+S031,savings,zh,储蓄到期后钱会转到哪里？
+S031,savings,ru,"Куда переводятся деньги, когда заканчивается срок вклада?"
+S032,savings,en,Can you compare deposit products with high interest rates?
+S032,savings,vi,So sánh giúp mình mấy gói tiết kiệm lãi suất cao với.
+S032,savings,zh,帮我比较一下高利率的存款产品
+S032,savings,ru,"Сравните, пожалуйста, вклады с высокой процентной ставкой."
+S033,savings,en,Can I keep my savings account after I leave Korea?
+S033,savings,vi,Về nước rồi có giữ sổ tiết kiệm tiếp được không?
+S033,savings,zh,出境以后储蓄还能继续保留吗？
+S033,savings,ru,Можно сохранить вклад после отъезда из Кореи?
+S034,savings,en,How much interest would I get on 10 million won for a year?
+S034,savings,vi,Gửi 10 triệu won trong 1 năm thì được bao nhiêu tiền lãi?
+S034,savings,zh,存1000万韩元一年能拿多少利息？
+S034,savings,ru,"Сколько процентов я получу, если положу 10 миллионов вон на год?"
+S035,savings,en,Do I need a separate account for installment savings?
+S035,savings,vi,Gửi tiết kiệm góp có phải mở sổ riêng không?
+S035,savings,zh,零存整取需要另开一个账户吗？
+S035,savings,ru,Для накопительного вклада нужно открывать отдельный счёт?
+R001,remittance,en,How much is the fee to send money to Vietnam?
+R001,remittance,vi,Chuyển tiền về Việt Nam mất phí bao nhiêu?
+R001,remittance,zh,往越南汇款手续费多少？
+R001,remittance,ru,Какая комиссия за перевод денег во Вьетнам?
+R002,remittance,en,What's the limit for sending money abroad?
+R002,remittance,vi,Hạn mức chuyển tiền ra nước ngoài là bao nhiêu?
+R002,remittance,zh,海外汇款的限额是多少？
+R002,remittance,ru,Какой лимит на переводы за границу?
+R003,remittance,en,How many days does it take to send money to China?
+R003,remittance,vi,Gửi tiền sang Trung Quốc mất mấy ngày?
+R003,remittance,zh,汇款到中国要几天？
+R003,remittance,ru,Сколько дней идёт перевод в Китай?
+R004,remittance,en,Can I send money overseas using the app?
+R004,remittance,vi,Có chuyển tiền ra nước ngoài bằng app được không?
+R004,remittance,zh,可以用APP汇款到国外吗？
+R004,remittance,ru,Можно отправить деньги за границу через приложение?
+R005,remittance,en,What's the cheapest way to send my salary back home?
+R005,remittance,vi,Cách rẻ nhất để gửi lương về quê là gì?
+R005,remittance,zh,把工资寄回老家最便宜的方法是什么？
+R005,remittance,ru,Как дешевле всего отправить зарплату домой?
+R006,remittance,en,What info do I need to send money abroad?
+R006,remittance,vi,Chuyển tiền quốc tế cần những thông tin gì?
+R006,remittance,zh,海外汇款需要哪些信息？
+R006,remittance,ru,Какие данные нужны для международного перевода?
+R007,remittance,en,What is a SWIFT code?
+R007,remittance,vi,Mã SWIFT là gì vậy?
+R007,remittance,zh,SWIFT代码是什么？
+R007,remittance,ru,Что такое SWIFT-код?
+R008,remittance,en,I entered the wrong recipient account number. What do I do?
+R008,remittance,vi,"Mình ghi sai số tài khoản người nhận rồi, phải làm sao?"
+R008,remittance,zh,收款人账号填错了，怎么办？
+R008,remittance,ru,Я ввёл неправильный номер счёта получателя. Что делать?
+R009,remittance,en,"Can I send more than $50,000 a year?"
+R009,remittance,vi,Một năm gửi hơn 50 nghìn đô có được không?
+R009,remittance,zh,一年汇超过5万美元可以吗？
+R009,remittance,ru,Можно отправить больше 50 000 долларов в год?
+R010,remittance,en,Can I set up automatic monthly transfers to my family in the Philippines?
+R010,remittance,vi,Có cài chuyển tiền tự động hàng tháng cho gia đình ở Philippines được không?
+R010,remittance,zh,能设置每月自动给菲律宾的家人汇款吗？
+R010,remittance,ru,Можно настроить автоматический ежемесячный перевод семье на Филиппины?
+R011,remittance,en,How do I receive money someone sends me from abroad?
+R011,remittance,vi,Người ở nước ngoài gửi tiền cho mình thì nhận thế nào?
+R011,remittance,zh,国外有人给我汇钱，我怎么收？
+R011,remittance,ru,"Как получить деньги, которые мне отправили из-за границы?"
+R012,remittance,en,Is there a fee to receive money from overseas?
+R012,remittance,vi,Nhận tiền từ nước ngoài có mất phí không?
+R012,remittance,zh,收国外汇款要手续费吗？
+R012,remittance,ru,Есть ли комиссия за получение перевода из-за границы?
+R013,remittance,en,Where's the cheapest place to exchange money?
+R013,remittance,vi,Đổi tiền ở đâu là rẻ nhất?
+R013,remittance,zh,在哪里换钱最划算？
+R013,remittance,ru,Где выгоднее всего обменять деньги?
+R014,remittance,en,What's the dollar exchange rate today?
+R014,remittance,vi,Hôm nay tỷ giá đô la bao nhiêu?
+R014,remittance,zh,今天美元汇率多少？
+R014,remittance,ru,Какой сегодня курс доллара?
+R015,remittance,en,Can I exchange won for Vietnamese dong?
+R015,remittance,vi,Đổi tiền won sang tiền đồng Việt Nam được không?
+R015,remittance,zh,韩元能换成越南盾吗？
+R015,remittance,ru,Можно поменять воны на вьетнамские донги?
+R016,remittance,en,Is exchanging money at the airport more expensive than at a bank?
+R016,remittance,vi,Đổi tiền ở sân bay có đắt hơn ngân hàng không?
+R016,remittance,zh,机场换汇比银行贵吗？
+R016,remittance,ru,"Обмен валюты в аэропорту дороже, чем в банке?"
+R017,remittance,en,I sent money but it hasn't arrived yet.
+R017,remittance,vi,Mình chuyển tiền rồi mà vẫn chưa tới.
+R017,remittance,zh,我汇了款，但对方还没收到。
+R017,remittance,ru,"Я отправил деньги, но они до сих пор не пришли."
+R018,remittance,en,Can I cancel an international transfer?
+R018,remittance,vi,Có hủy lệnh chuyển tiền quốc tế được không?
+R018,remittance,zh,海外汇款可以取消吗？
+R018,remittance,ru,Можно отменить международный перевод?
+R019,remittance,en,How do I get a receipt for my overseas transfer?
+R019,remittance,vi,Lấy biên lai chuyển tiền quốc tế ở đâu?
+R019,remittance,zh,海外汇款的凭证怎么拿？
+R019,remittance,ru,Как получить квитанцию о переводе за границу?
+R020,remittance,en,Do I need my ARC to send money abroad?
+R020,remittance,vi,Chuyển tiền ra nước ngoài có cần thẻ người nước ngoài không?
+R020,remittance,zh,汇款需要外国人登录证吗？
+R020,remittance,ru,Нужна ли ID-карта иностранца для перевода денег за границу?
+R021,remittance,en,Can I send money to Nepal too?
+R021,remittance,vi,Gửi tiền đi Nepal có được không?
+R021,remittance,zh,也能汇款到尼泊尔吗？
+R021,remittance,ru,В Непал тоже можно отправить деньги?
+R022,remittance,en,What account details should I give someone overseas so they can send me money?
+R022,remittance,vi,Muốn nhận tiền từ nước ngoài thì phải đưa thông tin tài khoản gì?
+R022,remittance,zh,要从国外收款，我应该提供哪些账户信息？
+R022,remittance,ru,"Какие реквизиты счёта нужно сообщить, чтобы мне прислали деньги из-за границы?"
+R023,remittance,en,Is there any way to get a discount on transfer fees?
+R023,remittance,vi,Có cách nào được giảm phí chuyển tiền không?
+R023,remittance,zh,汇款手续费有优惠的方法吗？
+R023,remittance,ru,Есть ли способ получить скидку на комиссию за перевод?
+R024,remittance,en,Is it safe to use a remittance app instead of a bank?
+R024,remittance,vi,Dùng app chuyển tiền thay vì ngân hàng có an toàn không?
+R024,remittance,zh,不用银行，用汇款APP安全吗？
+R024,remittance,ru,Безопасно ли пользоваться приложением для переводов вместо банка?
+R025,remittance,en,Do I have to go to a bank counter to send money to Uzbekistan?
+R025,remittance,vi,Chuyển tiền sang Uzbekistan có phải ra quầy ngân hàng không?
+R025,remittance,zh,汇款到乌兹别克斯坦必须去柜台办吗？
+R025,remittance,ru,"Чтобы отправить деньги в Узбекистан, нужно идти в отделение банка?"
+R026,remittance,en,Can I send small amounts abroad?
+R026,remittance,vi,Chuyển số tiền nhỏ ra nước ngoài được không?
+R026,remittance,zh,小额也能汇到国外吗？
+R026,remittance,ru,Можно переводить за границу небольшие суммы?
+R027,remittance,en,"Which exchange rate is applied when I send money, and from what time?"
+R027,remittance,vi,Khi chuyển tiền thì tỷ giá được tính theo thời điểm nào?
+R027,remittance,zh,汇款时汇率按什么时候的算？
+R027,remittance,ru,По курсу на какой момент рассчитывается перевод?
+R028,remittance,en,Do I need the recipient's address to send money to a foreign account?
+R028,remittance,vi,Gửi tiền vào tài khoản nước ngoài có cần địa chỉ người nhận không?
+R028,remittance,zh,汇到国外账户需要收款人地址吗？
+R028,remittance,ru,Нужен ли адрес получателя для перевода на зарубежный счёт?
+R029,remittance,en,Do I need to designate a main bank for overseas remittance?
+R029,remittance,vi,Chuyển tiền quốc tế có phải đăng ký ngân hàng giao dịch chỉ định không?
+R029,remittance,zh,海外汇款需要指定交易银行吗？
+R029,remittance,ru,Нужно ли выбирать основной банк для переводов за границу?
+R030,remittance,en,Can I send money abroad on weekends?
+R030,remittance,vi,Cuối tuần có chuyển tiền quốc tế được không?
+R030,remittance,zh,周末能汇款到国外吗？
+R030,remittance,ru,Можно делать международные переводы в выходные?
+R031,remittance,en,Can the recipient get the money in their local currency?
+R031,remittance,vi,Người nhận có nhận được bằng tiền nước họ không?
+R031,remittance,zh,可以让对方收到当地货币吗？
+R031,remittance,ru,Может ли получатель получить деньги в своей местной валюте?
+R032,remittance,en,Can I change my leftover won into dollars when I leave Korea?
+R032,remittance,vi,Lúc về nước có đổi số won còn lại sang đô được không?
+R032,remittance,zh,出境时剩下的韩元能换成美元吗？
+R032,remittance,ru,Можно обменять оставшиеся воны на доллары при отъезде?
+R033,remittance,en,What is an intermediary bank fee?
+R033,remittance,vi,Phí ngân hàng trung gian là gì?
+R033,remittance,zh,中转行手续费是什么？
+R033,remittance,ru,Что такое комиссия банка-посредника?
+R034,remittance,en,What happens if the money I sent abroad gets returned?
+R034,remittance,vi,Nếu tiền gửi ra nước ngoài bị trả lại thì sao?
+R034,remittance,zh,汇到国外的钱被退回来了会怎么样？
+R034,remittance,ru,"Что будет, если отправленные за границу деньги вернутся?"
+R035,remittance,en,Is there a branch where I can exchange money into Thai baht?
+R035,remittance,vi,Có chi nhánh nào đổi được tiền baht Thái không?
+R035,remittance,zh,有能换泰铢的网点吗？
+R035,remittance,ru,"Есть отделение, где можно поменять деньги на тайские баты?"
+O001,other,en,Can I get a loan?
+O001,other,vi,Mình vay tiền được không?
+O001,other,zh,我能贷款吗？
+O001,other,ru,Можно взять кредит?
+O002,other,en,Can foreigners get a personal credit loan?
+O002,other,vi,Người nước ngoài có vay tín chấp được không?
+O002,other,zh,外国人可以办信用贷款吗？
+O002,other,ru,Могут ли иностранцы получить потребительский кредит?
+O003,other,en,What's the interest rate on loans?
+O003,other,vi,Lãi suất vay là bao nhiêu?
+O003,other,zh,贷款利率是多少？
+O003,other,ru,Какая процентная ставка по кредиту?
+O004,other,en,Can foreigners get a jeonse deposit loan?
+O004,other,vi,Người nước ngoài có vay tiền đặt cọc thuê nhà jeonse được không?
+O004,other,zh,外国人能申请全租房贷款吗？
+O004,other,ru,Могут ли иностранцы получить кредит на депозит чонсе?
+O005,other,en,Can I borrow money using my savings as collateral?
+O005,other,vi,Có thể thế chấp sổ tiết kiệm để vay tiền không?
+O005,other,zh,可以用储蓄做抵押贷款吗？
+O005,other,ru,Можно взять кредит под залог вклада?
+O006,other,en,Can I get a credit card?
+O006,other,vi,Mình làm thẻ tín dụng được không?
+O006,other,zh,我能办信用卡吗？
+O006,other,ru,Можно оформить кредитную карту?
+O007,other,en,What's the credit limit on foreigners' credit cards?
+O007,other,vi,Hạn mức thẻ tín dụng cho người nước ngoài là bao nhiêu?
+O007,other,zh,外国人信用卡额度是多少？
+O007,other,ru,Какой кредитный лимит по картам для иностранцев?
+O008,other,en,"If I'm late on my credit card payments, will it affect my visa?"
+O008,other,vi,Trả chậm thẻ tín dụng có ảnh hưởng tới visa không?
+O008,other,zh,信用卡逾期会影响签证吗？
+O008,other,ru,"Если я просрочу платёж по кредитной карте, это повлияет на визу?"
+O009,other,en,Do foreigners have to join national health insurance?
+O009,other,vi,Người nước ngoài có bắt buộc tham gia bảo hiểm y tế không?
+O009,other,zh,外国人必须加入健康保险吗？
+O009,other,ru,Иностранцы обязаны оформлять национальную медицинскую страховку?
+O010,other,en,Can foreigners get private medical insurance?
+O010,other,vi,Người nước ngoài có mua bảo hiểm chi phí y tế được không?
+O010,other,zh,外国人可以买实损医疗保险吗？
+O010,other,ru,Могут ли иностранцы купить частную медицинскую страховку?
+O011,other,en,Where can I get car insurance?
+O011,other,vi,Mua bảo hiểm ô tô ở đâu?
+O011,other,zh,汽车保险在哪里买？
+O011,other,ru,Где оформить автостраховку?
+O012,other,en,Can foreigners buy Korean stocks?
+O012,other,vi,Người nước ngoài có mua cổ phiếu Hàn Quốc được không?
+O012,other,zh,外国人能买韩国股票吗？
+O012,other,ru,Могут ли иностранцы покупать корейские акции?
+O013,other,en,I want to invest in a fund.
+O013,other,vi,Mình muốn mua chứng chỉ quỹ.
+O013,other,zh,我想买基金。
+O013,other,ru,Хочу вложиться в фонд.
+O014,other,en,Is it okay to buy Bitcoin?
+O014,other,vi,Mua bitcoin có ổn không?
+O014,other,zh,可以买比特币吗？
+O014,other,ru,Можно ли покупать биткоин?
+O015,other,en,How do I extend my visa?
+O015,other,vi,Gia hạn visa thế nào?
+O015,other,zh,签证怎么延期？
+O015,other,ru,Как продлить визу?
+O016,other,en,Do I need a bank balance certificate to extend my stay?
+O016,other,vi,Gia hạn thời gian lưu trú có cần giấy xác nhận số dư không?
+O016,other,zh,延长滞留期限需要存款证明吗？
+O016,other,ru,Нужна ли справка об остатке на счёте для продления срока пребывания?
+O017,other,en,Where do I get my ARC reissued?
+O017,other,vi,Làm lại thẻ người nước ngoài ở đâu?
+O017,other,zh,外国人登录证在哪里补办？
+O017,other,ru,Где переоформить ID-карту иностранца?
+O018,other,en,What do I need to switch to an E-7 visa?
+O018,other,vi,Muốn đổi sang visa E-7 thì cần gì?
+O018,other,zh,想换E-7签证需要什么？
+O018,other,ru,"Что нужно, чтобы перейти на визу E-7?"
+O019,other,en,What do I need to get a phone plan as a foreigner?
+O019,other,vi,Người nước ngoài đăng ký số điện thoại cần những gì?
+O019,other,zh,外国人办手机号需要什么？
+O019,other,ru,"Что нужно иностранцу, чтобы подключить мобильную связь?"
+O020,other,en,Where can I buy a prepaid SIM card?
+O020,other,vi,Mua sim trả trước ở đâu?
+O020,other,zh,预付费SIM卡在哪里买？
+O020,other,ru,Где купить предоплаченную SIM-карту?
+O021,other,en,How much is a typical deposit for a monthly-rent apartment?
+O021,other,vi,Thuê nhà theo tháng thì tiền cọc thường bao nhiêu?
+O021,other,zh,租月租房一般押金要多少？
+O021,other,ru,Какой обычно залог при аренде квартиры с помесячной оплатой?
+O022,other,en,How can I avoid jeonse rental scams?
+O022,other,vi,Làm sao để không bị lừa khi thuê nhà jeonse?
+O022,other,zh,怎样才能避免全租诈骗？
+O022,other,ru,Как не стать жертвой мошенничества с арендой чонсе?
+O023,other,en,Is there an interpreter service when signing a lease at a real estate agency?
+O023,other,vi,Lúc ký hợp đồng nhà ở văn phòng bất động sản có dịch vụ phiên dịch không?
+O023,other,zh,在房产中介签合同时有翻译服务吗？
+O023,other,ru,Есть ли услуги переводчика при заключении договора в агентстве недвижимости?
+O024,other,en,Can you recommend a good restaurant nearby?
+O024,other,vi,Gợi ý quán ăn ngon gần đây với.
+O024,other,zh,推荐一下附近好吃的餐厅
+O024,other,ru,Посоветуйте хороший ресторан поблизости.
+O025,other,en,How's the weather today?
+O025,other,vi,Hôm nay thời tiết thế nào?
+O025,other,zh,今天天气怎么样？
+O025,other,ru,Какая сегодня погода?
+O026,other,en,Where can I study Korean?
+O026,other,vi,Học tiếng Hàn ở đâu được?
+O026,other,zh,在哪里可以学韩语？
+O026,other,ru,Где можно изучать корейский язык?
+O027,other,en,How do I book a hospital appointment?
+O027,other,vi,Đặt lịch khám bệnh viện như thế nào?
+O027,other,zh,医院怎么预约？
+O027,other,ru,Как записаться на приём в больницу?
+O028,other,en,Do foreigners also have to do year-end tax settlement?
+O028,other,vi,Người nước ngoài có phải quyết toán thuế cuối năm không?
+O028,other,zh,外国人也要做年末结算吗？
+O028,other,ru,Иностранцам тоже нужно делать годовой перерасчёт налогов?
+O029,other,en,When can I receive my severance pay?
+O029,other,vi,Khi nào thì được nhận tiền trợ cấp thôi việc?
+O029,other,zh,退职金什么时候能拿到？
+O029,other,ru,Когда я могу получить выходное пособие?
+O030,other,en,How do I claim my departure guarantee insurance?
+O030,other,vi,Nhận bảo hiểm mãn hạn xuất cảnh như thế nào?
+O030,other,zh,出国满期保险怎么领取？
+O030,other,ru,Как получить выплату по страховке при выезде на родину?
+O031,other,en,I want to change my workplace under the Employment Permit System.
+O031,other,vi,Mình muốn đổi nơi làm việc theo chương trình EPS.
+O031,other,zh,我想在雇佣许可制下更换工作单位。
+O031,other,ru,Хочу сменить место работы по системе разрешений на работу (EPS).
+O032,other,en,Can I exchange my license for a Korean driver's license?
+O032,other,vi,Có đổi bằng lái sang bằng lái Hàn Quốc được không?
+O032,other,zh,我的驾照能换成韩国驾照吗？
+O032,other,ru,Можно обменять свои права на корейские водительские права?
+O033,other,en,How do I send a package?
+O033,other,vi,Gửi bưu kiện thế nào vậy?
+O033,other,zh,怎么寄快递？
+O033,other,ru,Как отправить посылку?
+O034,other,en,Can I get my national pension back when I leave Korea?
+O034,other,vi,Khi về nước có được nhận lại tiền lương hưu quốc dân không?
+O034,other,zh,出境时能退还国民年金吗？
+O034,other,ru,Можно вернуть взносы в национальную пенсию при отъезде из Кореи?
+O035,other,en,How can I improve my credit score?
+O035,other,vi,Làm sao để tăng điểm tín dụng?
+O035,other,zh,怎么提高信用分？
+O035,other,ru,Как повысить кредитный рейтинг?
+O036,other,en,I want to sign up for KakaoPay.
+O036,other,vi,Mình muốn đăng ký KakaoPay.
+O036,other,zh,我想注册KakaoPay。
+O036,other,ru,Хочу зарегистрироваться в KakaoPay.
+O037,other,en,Hello!
+O037,other,vi,Xin chào!
+O037,other,zh,你好！
+O037,other,ru,Здравствуйте!
+O038,other,en,Thanks a lot!
+O038,other,vi,Cảm ơn nhiều nha!
+O038,other,zh,谢谢！
+O038,other,ru,Спасибо большое!
