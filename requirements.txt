@@ -1,0 +1,8 @@
+# Runtime dependencies for Python 3.10+ (including the registered PDF CLI).
+Flask>=3.1,<4
+python-dotenv>=1,<2
+Werkzeug>=3.1,<4
+click>=8.1,<9
+pypdf>=5,<7
+# Server used by the README's python -m waitress command.
+waitress>=3,<4
