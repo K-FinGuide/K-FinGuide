@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>K-FinGuide | 금융 안내</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <script src="{{ url_for('static', filename='js/chat.js') }}" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="서비스 메뉴">
+      <a class="brand" href="/" aria-label="K-FinGuide 홈">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span><strong>K-FinGuide</strong><small>은행 이용을 더 쉽게</small></span>
+      </a>
+
+      <button class="new-chat-button" id="new-chat" type="button">
+        <span aria-hidden="true">＋</span><span data-i18n="newChat">새 질문</span>
+      </button>
+
+      <div class="sidebar-label" data-i18n="guideLabel">빠른 금융 가이드</div>
+      <nav class="guide-nav" aria-label="금융 가이드">
+        <button class="guide-link" type="button" data-guide="arrival-guide">
+          <span class="guide-icon" aria-hidden="true">✦</span><span data-i18n="arrivalGuide">한국에 처음 왔어요</span>
+        </button>
+        <button class="guide-link" type="button" data-guide="account-use">
+          <span class="guide-icon" aria-hidden="true">▣</span><span data-i18n="accountUse">계좌는 언제 필요할까요?</span>
+        </button>
+        <button class="guide-link" type="button" data-guide="remittance-comparison">
+          <span class="guide-icon" aria-hidden="true">⇄</span><span data-i18n="remittance">해외송금 알아보기</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-card">
+          <span class="privacy-icon" aria-hidden="true">✓</span>
+          <div><strong data-i18n="privacyTitle">개인정보 보호</strong><p data-i18n="privacyText">민감한 정보는 가린 뒤 처리합니다. 비밀번호나 전체 계좌번호는 입력하지 마세요.</p></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">K</span><strong>K-FinGuide</strong></div>
+        <div class="topbar-spacer"></div>
+        <button class="topbar-summary-button" id="summary-button" type="button">
+          <span aria-hidden="true">▤</span><span data-i18n="summaryCard">상담 요약 카드</span>
+        </button>
+        <label class="language-picker">
+          <span class="language-icon" aria-hidden="true">文</span>
+          <span class="sr-only" data-i18n="languageLabel">화면 언어</span>
+          <select id="language-select" aria-label="화면 언어">
+            <option value="auto">자동 감지</option>
+          </select>
+        </label>
+      </header>
+
+      <nav class="mobile-guide-nav" aria-label="빠른 금융 가이드">
+        <button class="guide-chip" type="button" data-guide="arrival-guide" data-i18n="arrivalGuide">한국에 처음 왔어요</button>
+        <button class="guide-chip" type="button" data-guide="account-use" data-i18n="accountUse">계좌는 언제 필요할까요?</button>
+        <button class="guide-chip" type="button" data-guide="remittance-comparison" data-i18n="remittance">해외송금 알아보기</button>
+      </nav>
+
+      <section class="conversation" aria-labelledby="page-title">
+        <div class="welcome" id="welcome">
+          <div class="welcome-symbol" aria-hidden="true">✦</div>
+          <p class="eyebrow" data-i18n="eyebrow">한국 은행 이용 안내</p>
+          <h1 id="page-title" data-i18n="welcomeTitle">한국에서의 금융 생활,<br>편하게 물어보세요.</h1>
+          <p class="welcome-description" data-i18n="welcomeDescription">계좌 개설, 예·적금, 해외송금 정보를 쉬운 말로 안내해 드려요.</p>
+          <div class="suggestion-grid" id="suggestions" aria-label="추천 질문">
+            <button class="suggestion" type="button" data-question="계좌를 만들 때 필요한 서류가 무엇인가요?">
+              <span class="suggestion-icon" aria-hidden="true">▣</span><span data-i18n="suggestAccount">계좌 개설 서류가 궁금해요</span><span aria-hidden="true">↗</span>
+            </button>
+            <button class="suggestion" type="button" data-question="해외로 송금하는 방법을 알려주세요.">
+              <span class="suggestion-icon" aria-hidden="true">⇄</span><span data-i18n="suggestRemit">해외송금 방법을 알고 싶어요</span><span aria-hidden="true">↗</span>
+            </button>
+            <button class="suggestion" type="button" data-question="예금과 적금의 차이를 알려주세요.">
+              <span class="suggestion-icon" aria-hidden="true">◷</span><span data-i18n="suggestSavings">예금과 적금의 차이는 뭔가요?</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="message-list" id="message-list" role="log" aria-live="polite" aria-relevant="additions text"></div>
+        <div class="scroll-anchor" id="scroll-anchor" aria-hidden="true"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="question-input" data-i18n="questionLabel">질문 입력</label>
+          <textarea id="question-input" name="question" rows="1" maxlength="1000" required
+            placeholder="궁금한 금융 정보를 물어보세요…" aria-describedby="input-help"></textarea>
+          <div class="composer-bottom">
+            <span class="input-help" id="input-help"><span data-i18n="inputHint">개인정보를 제외하고 질문해 주세요</span><span id="char-count">0 / 1000</span></span>
+            <button class="send-button" id="send-button" type="submit" aria-label="질문 보내기">
+              <span data-i18n="send">보내기</span><span aria-hidden="true">↑</span>
+            </button>
+          </div>
+        </form>
+        <p class="disclaimer" data-i18n="disclaimer">AI 안내는 참고용입니다. 실제 거래 조건과 가입 가능 여부는 해당 금융기관에 확인하세요.</p>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="content-dialog" id="content-dialog" aria-labelledby="content-title">
+    <div class="dialog-heading"><div><p class="eyebrow" data-i18n="guideLabel">빠른 금융 가이드</p><h2 id="content-title"></h2></div><button class="icon-button" type="button" data-close="content-dialog" aria-label="닫기">×</button></div>
+    <div class="dialog-body" id="content-body"></div>
+  </dialog>
+
+  <dialog class="content-dialog" id="summary-dialog" aria-labelledby="summary-title">
+    <div class="dialog-heading"><div><p class="eyebrow" data-i18n="summaryCard">상담 요약 카드</p><h2 id="summary-title" data-i18n="summaryTitle">은행 방문 전에 확인해요</h2></div><button class="icon-button" type="button" data-close="summary-dialog" aria-label="닫기">×</button></div>
+    <div class="dialog-body" id="summary-body"></div>
+  </dialog>
+
+  <dialog class="content-dialog report-dialog" id="report-dialog" aria-labelledby="report-title">
+    <form id="report-form" method="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow" data-i18n="reportEyebrow">답변 개선에 도움을 주세요</p><h2 id="report-title" data-i18n="reportTitle">이 답변에 문제가 있나요?</h2></div><button class="icon-button" type="button" data-close="report-dialog" aria-label="닫기">×</button></div>
+      <label class="sr-only" for="report-detail" data-i18n="reportLabel">신고 내용</label>
+      <textarea id="report-detail" maxlength="1000" required data-i18n-placeholder="reportPlaceholder" placeholder="어떤 점이 잘못되었는지 적어주세요."></textarea>
+      <div class="dialog-actions"><button class="secondary-button" type="button" data-close="report-dialog" data-i18n="cancel">취소</button><button class="primary-button" type="submit" data-i18n="submitReport">신고 보내기</button></div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
