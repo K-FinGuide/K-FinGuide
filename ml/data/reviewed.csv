@@ -1,0 +1,632 @@
+﻿seed_id,label,lang,text,text_ko
+A001,account,en,"I don't have my ARC yet, can I still open a bank account?","아직 ARC가 없는데, 그래도 은행 계좌를 개설할 수 있나요?"
+A001,account,vi,Chưa có thẻ người nước ngoài thì có mở tài khoản ngân hàng được không ạ?,외국인 신분증이 없으면 은행 계좌를 개설할 수 있나요?
+A001,account,zh,还没拿到外国人登录证，能先开银行账户吗？,"아직 외국인 등록증을 받지 못했다면, 먼저 은행 계좌를 개설해도 되나요?"
+A001,account,ru,"У меня ещё нет ID-карты иностранца, можно открыть счёт в банке?","아직 외국인 신분증이 없는데, 은행 계좌를 개설할 수 있나요?"
+A002,account,en,Is a passport alone enough to open an account?,여권만으로도 계좌를 개설하기에 충분한가요?
+A002,account,vi,Chỉ có hộ chiếu thôi thì mở tài khoản được không?,여권만 있으면 계좌를 개설할 수 있나요?
+A002,account,zh,只带护照可以开户吗？,여권만 가지고 계좌를 개설할 수 있나요?
+A002,account,ru,Можно открыть счёт только по паспорту?,여권으로만 계좌를 개설하는 것이 가능한가요?
+A003,account,en,What documents do foreigners need to open a bank account in Korea?,외국인이 한국에서 은행 계좌를 개설하려면 어떤 서류가 필요한가요?
+A003,account,vi,Người nước ngoài mở tài khoản ở Hàn cần giấy tờ gì vậy?,외국인이 한국에서 계좌를 개설하려면 어떤 서류가 필요한가요?
+A003,account,zh,外国人在韩国开户需要准备哪些材料？,외국인이 한국에서 계좌를 개설하기 위해 어떤 서류를 준비해야 하나요?
+A004,account,en,I just arrived in Korea a week ago. Can I open a bank account already?,저는 일주일 전에 한국에 도착했어요. 벌써 은행 계좌를 개설해도 되나요?
+A004,account,vi,"Mình mới sang Hàn được một tuần, mở tài khoản được chưa?","한국에 온 지 겨우 일주일밖에 안 됐는데, 벌써 계좌를 개설해도 될까요?"
+A004,account,zh,我才来韩国一周，现在可以开户吗？,한국에 온 지 겨우 일주일밖에 안 됐어요. 지금 계좌를 개설할 수 있나요?
+A004,account,ru,Я приехал в Корею неделю назад. Уже можно открыть банковский счёт?,저는 일주일 전에 한국에 도착했습니다. 벌써 은행 계좌를 개설할 수 있나요?
+A005,account,en,I'm an international student. Do I need a certificate of enrollment to open an account?,저는 국제 학생입니다. 계좌를 개설하려면 등록 증명서가 꼭 필요한가요?
+A005,account,vi,"Em là du học sinh, mở tài khoản có cần giấy chứng nhận đang học không ạ?","저는 국제 학생인데, 계좌를 개설하려면 현재 학업 증명서가 필요한가요?"
+A005,account,zh,我是留学生，开户需要在读证明吗？,저는 유학생입니다. 계좌를 개설하려면 등록 증명이 필요한가요?
+A005,account,ru,Я иностранный студент. Нужна ли справка с места учёбы для открытия счёта?,저는 국제 학생입니다. 계좌를 개설하려면 학교에서 발급한 증명서가 필요한가요?
+A006,account,en,Which type of account should I open to get my salary from my company?,회사에서 급여를 받으려면 어떤 계좌를 개설해야 할까요?
+A006,account,vi,Để nhận lương từ công ty thì nên mở loại tài khoản nào?,회사로부터 급여를 받으려면 어떤 유형의 계좌를 개설해야 하나요?
+A006,account,zh,公司要给我发工资，我应该开什么样的账户？,회사에서 저에게 월급을 주고 싶어 합니다. 어떤 계좌를 개설해야 할까요?
+A006,account,ru,"Какой счёт открыть, чтобы получать зарплату от компании?",회사에서 급여를 받으려면 어떤 계좌를 개설해야 하나요?
+A007,account,en,Can I open an account online through the bank app without visiting a branch?,지점에 직접 가지 않고도 은행 앱을 통해 온라인으로 계좌를 개설할 수 있나요?
+A007,account,vi,Có thể mở tài khoản online qua app mà không cần ra ngân hàng không?,은행에 가지 않고도 앱을 통해 온라인 계좌를 개설하는 것이 가능할까요?
+A007,account,zh,可以不去网点，直接在银行APP上开户吗？,지점에 가지 않고도 은행 앱에서 바로 계좌를 개설할 수 있나요?
+A007,account,ru,"Можно открыть счёт онлайн через приложение банка, не приходя в отделение?",은행 앱으로 지점에 직접 오지 않고도 온라인으로 계좌를 개설하는 것이 가능한가요?
+A008,account,en,can foreigners sign up for mobile banking apps?,외국인도 모바일 뱅킹 앱에 가입할 수 있나요?
+A008,account,vi,Người nước ngoài có đăng ký ngân hàng di động trên điện thoại được không?,외국인은 휴대폰으로 모바일 뱅킹을 등록할 수 있나요?
+A008,account,zh,外国人能注册手机银行吗？,외국인도 모바일 뱅킹을 등록할 수 있나요?
+A008,account,ru,Иностранцы могут подключить мобильный банкинг?,외국인이 모바일 뱅킹을 연결할 수 있나요?
+A009,account,en,Do I get a debit card at the same time when I open my account?,계좌를 개설할 때 동시에 직불카드를 받나요?
+A009,account,vi,Mở tài khoản xong có được làm thẻ ghi nợ luôn không?,계좌를 개설한 후 바로 직불카드를 신청할 수 있나요?
+A009,account,zh,开户的时候能同时办借记卡吗？,계좌를 개설할 때 동시에 직불카드를 신청할 수 있나요?
+A009,account,ru,Дебетовую карту выдают сразу при открытии счёта?,계좌 개설 즉시 직불카드가 발급되나요?
+A010,account,en,How long does it take to get my debit card?,직불카드를 받는 데 얼마나 걸리나요?
+A010,account,vi,Làm thẻ ghi nợ mất mấy ngày vậy?,직불카드를 만드는 데 며칠이 걸리나요?
+A010,account,zh,借记卡办下来要几天？,직불카드를 받는 데 며칠이 걸리나요?
+A010,account,ru,Сколько дней делается дебетовая карта?,직불카드는 며칠 발급되나요?
+A011,account,en,can i get a card?,카드 받을 수 있을까요?
+A012,account,en,Do I have to go to the bank in person to sign up for internet banking?,인터넷 뱅킹을 신청하려면 직접 은행에 가야 하나요?
+A012,account,vi,Đăng ký internet banking có phải ra tận ngân hàng không?,인터넷 뱅킹 등록하려면 은행에 직접 가야 하나요?
+A012,account,zh,开通网银必须本人去银行吗？,온라인 뱅킹을 활성화하려면 직접 은행에 가야 하나요?
+A012,account,ru,"Чтобы подключить интернет-банкинг, обязательно идти в банк лично?",인터넷 뱅킹을 활성화하려면 반드시 직접 은행에 가야 하나요?
+A013,account,en,"My account says it's a ""limited account."" What does that mean?","제 계정에는 ""제한 계정""이라고 나와 있어요. 그게 무슨 뜻인가요?"
+A013,account,vi,"Tài khoản của mình bị ghi là tài khoản giới hạn hạn mức, vậy là sao?","제 계정이 한도 계정으로 표시되어 있는데, 그게 무슨 뜻인가요?"
+A013,account,zh,我的账户显示是“限额账户”，这是什么意思？,"제 계정이 ""한도 계정""으로 표시되는데, 그게 무슨 뜻인가요?"
+A013,account,ru,У меня счёт отображается как «счёт с ограниченным лимитом». Что это значит?,"제 계정은 ""한도 제한 계정""으로 표시됩니다. 이게 무슨 뜻인가요?"
+A014,account,en,What do I need to remove the transfer limit on my account?,내 계정의 송금 한도를 제거하려면 무엇이 필요한가요?
+A014,account,vi,Muốn gỡ giới hạn chuyển tiền trên tài khoản thì cần những gì?,계좌의 이체 한도를 제거하려면 무엇이 필요한가요?
+A014,account,zh,解除账户转账限额需要什么材料？,계좌 이전 한도를 해제하려면 어떤 재료가 필요한가요?
+A014,account,ru,"Что нужно, чтобы снять ограничение по переводам на счёте?",계좌의 이체 제한을 해제하려면 무엇이 필요한가요?
+A015,account,en,Will my bank account be frozen if my ARC expires?,ARC가 만료되면 제 은행 계좌가 동결되나요?
+A015,account,vi,Thẻ cư trú hết hạn thì tài khoản có bị khóa không?,거주 카드가 만료되면 계좌가 잠기나요?
+A015,account,zh,外国人登录证过期了，账户会被冻结吗？,외국인의 등록 카드가 만료되면 제 계정이 동결되나요?
+A015,account,ru,"Если срок действия ID-карты иностранца истечёт, мой счёт заблокируют?",외국인의 신분증이 만료되면 제 계정이 차단되나요?
+A016,account,en,Is there a branch with English-speaking staff where I can open an account?,영어를 할 수 있는 직원이 있는 지점에서 계좌를 개설할 수 있나요?
+A016,account,vi,Có chi nhánh nào có nhân viên nói tiếng Anh để mở tài khoản không?,계좌를 개설할 수 있는 영어 구사 직원이 있는 지점이 있나요?
+A016,account,zh,有没有会说英语的职员的网点可以开户？,영어를 구사하는 직원들이 계좌를 열 수 있는 지점이 있나요?
+A017,account,en,I don't have a Korean phone number yet. Can I still open an account?,아직 한국어 전화번호가 없어요. 그래도 계좌를 개설할 수 있나요?
+A017,account,vi,Chưa có số điện thoại Hàn thì mở tài khoản được không?,한국 전화번호가 없어도 계좌를 개설할 수 있나요?
+A017,account,zh,没有韩国手机号也能开户吗？,한국어 전화번호 없이도 계좌를 개설할 수 있나요?
+A017,account,ru,У меня пока нет корейского номера телефона. Можно открыть счёт?,아직 한국 전화번호가 없어요. 계좌를 개설할 수 있나요?
+A018,account,en,Do I need proof of address to open an account?,계좌를 개설하려면 주소 증명이 필요한가요?
+A018,account,vi,Mở tài khoản có cần giấy xác nhận địa chỉ không?,계좌를 개설하려면 주소 확인서가 꼭 필요한가요?
+A018,account,ru,Нужно ли подтверждение адреса для открытия счёта?,계좌를 개설할 때 주소 확인이 꼭 필요한가요?
+A019,account,en,I forgot my bank account PIN. What should I do?,은행 계좌 PIN을 깜빡했어요. 어떻게 해야 할까요?
+A019,account,vi,"Mình quên mật khẩu tài khoản rồi, phải làm sao?","계정 비밀번호를 잊어버렸는데, 어떻게 해야 할까요?"
+A019,account,zh,我忘了存折密码，怎么办？,"비밀번호를 잊어버렸는데, 어떻게 해야 할까요?"
+A019,account,ru,Я забыл пин-код от счёта. Что делать?,계정 PIN 코드를 깜빡했어요. 어떻게 해야 할까요?
+A020,account,en,Where can I get an OTP device for banking?,은행 업무용 OTP 기기는 어디서 구할 수 있나요?
+A020,account,vi,Lấy OTP ngân hàng ở đâu vậy?,은행 OTP는 어디서 받을 수 있나요?
+A020,account,zh,银行的OTP在哪里办理？,은행 OTP는 어디에서 신청할 수 있나요?
+A020,account,ru,Где получить OTP для банка?,은행의 OTP는 어디서 받을 수 있나요?
+A021,account,en,Should I close my account before I leave Korea?,한국을 떠나기 전에 계정을 닫아야 할까요?
+A021,account,vi,Trước khi về nước có cần đóng tài khoản không?,베트남으로 돌아가기 전에 계좌를 닫아야 하나요?
+A021,account,zh,回国前需要注销银行账户吗？,중국으로 돌아가기 전에 은행 계좌를 닫아야 하나요?
+A021,account,ru,Нужно ли закрывать счёт перед отъездом из Кореи?,한국을 떠나기 전에 계좌를 닫아야 하나요?
+A022,account,en,Can I use my Korean debit card to pay overseas?,한국 체크카드를 사용해 해외 결제를 할 수 있나요?
+A022,account,vi,Thẻ ghi nợ Hàn Quốc của mình có thanh toán ở nước ngoài được không?,내 한국 직불카드를 해외 결제에 사용할 수 있나요?
+A022,account,zh,外国人办的借记卡在国外也能刷吗？,외국인이 발급한 직불카드가 해외에서 사용할 수 있나요?
+A022,account,ru,Можно ли расплачиваться корейской дебетовой картой за границей?,해외에서 한국 직불카드로 결제하는 것이 가능한가요?
+A023,account,en,My account application was rejected. Why might that be?,제 계정 신청이 거절되었습니다. 왜 그럴까요?
+A023,account,vi,"Mình bị từ chối mở tài khoản, lý do có thể là gì?","계좌가 거부됐는데, 그 이유가 뭘까요?"
+A023,account,zh,我申请开户被拒了，可能是什么原因？,제 계정 신청이 거절되었습니다. 그 이유가 무엇일까요?
+A023,account,ru,Мне отказали в открытии счёта. В чём может быть причина?,계좌 개설이 거부되었습니다. 그 이유가 무엇일까요?
+A024,account,en,Can a foreigner open two bank accounts?,외국인이 은행 계좌 두 개를 개설할 수 있나요?
+A024,account,vi,Người nước ngoài mở được hai tài khoản không?,외국인이 두 개의 계좌를 개설할 수 있나요?
+A025,account,en,Is there a fee to open an account?,계좌 개설에 수수료가 있나요?
+A025,account,zh,开户要手续费吗？,계좌 개설 시 수수료가 있나요?
+A026,account,en,I'm on an E-9 visa. Can I open a bank account?,저는 E-9 비자를 가지고 있습니다. 은행 계좌를 개설할 수 있나요?
+A026,account,vi,Mình visa E-9 thì có mở tài khoản ngân hàng được không?,E-9 비자를 가지고 있으면 은행 계좌를 개설할 수 있나요?
+A026,account,zh,我是E-9签证，可以开银行账户吗？,"저는 E-9 비자를 가지고 있는데, 은행 계좌를 개설할 수 있나요?"
+A027,account,en,Can I get a debit card with a transit card function?,교통카드 기능이 있는 직불카드를 받을 수 있나요?
+A027,account,vi,Có làm được thẻ ghi nợ có chức năng thẻ giao thông không?,교통카드 기능이 포함된 직불카드를 만드는 것이 가능할까요?
+A028,account,en,Is there a fee for withdrawing cash at an ATM with my debit card?,체크카드로 ATM에서 현금을 인출할 때 수수료가 있나요?
+A028,account,vi,Rút tiền ở ATM bằng thẻ ghi nợ có mất phí không?,ATM에서 직불카드를 사용해 돈을 인출할 때 수수료가 있나요?
+A028,account,zh,用借记卡在ATM取钱要手续费吗？,직불카드로 ATM에서 돈을 인출할 때 수수료가 있나요?
+A028,account,ru,Есть ли комиссия за снятие наличных в банкомате по дебетовой карте?,ATM에서 직불카드를 사용한 현금 인출 시 수수료가 있나요?
+A029,account,en,How do I get a certificate for internet banking?,인터넷 뱅킹 인증서는 어떻게 받나요?
+A029,account,vi,Làm chứng thư số để dùng internet banking như thế nào?,인터넷 뱅킹용 디지털 인증서를 만드는 방법은?
+A029,account,zh,网银证书怎么申请？,온라인 뱅킹 인증서를 어떻게 신청하나요?
+A029,account,ru,Как получить сертификат для интернет-банкинга?,인터넷 뱅킹 인증서를 어떻게 취득하나요?
+A030,account,en,Identity verification keeps failing on the bank app.,은행 앱에서 신원 확인이 계속 실패합니다.
+A030,account,vi,App ngân hàng cứ xác minh danh tính thất bại hoài.,은행 앱들은 신원 확인이 반복적으로 실패합니다.
+A030,account,zh,银行APP的实名认证一直失败。,은행 앱의 실명 인증은 꾸준히 실패하고 있습니다.
+A030,account,ru,Проверка личности в банковском приложении всё время не проходит.,은행 앱에서 신원 확인이 항상 이루어지는 것은 아닙니다.
+A031,account,en,Can I open an account in my child's name?,아이 이름으로 계좌를 개설할 수 있나요?
+A031,account,vi,Có mở tài khoản đứng tên con mình được không?,자녀 이름으로 계좌를 개설하는 것이 가능한가요?
+A031,account,ru,Можно открыть счёт на имя ребёнка?,아이 이름으로 계좌를 개설하는 것이 가능한가요?
+A032,account,en,Can I open an account with a domestic residence report card?,국내 거주 증명서로 계좌를 개설할 수 있나요?
+A032,account,vi,Dùng thẻ đăng ký cư trú trong nước mở tài khoản được không?,국내 거주 등록증으로 계좌를 개설할 수 있나요?
+A032,account,zh,用居所申报证可以开户吗？,거주 신고 증명서로 계좌를 개설할 수 있나요?
+A032,account,ru,Можно открыть счёт с удостоверением о регистрации места проживания в Корее?,한국에서 거주 등록증을 가지고 계좌를 개설할 수 있나요?
+A033,account,en,Can I make a reservation before going to the bank to open an account?,은행에 가서 계좌를 개설하기 전에 예약을 할 수 있나요?
+A033,account,vi,Có đặt lịch trước khi ra ngân hàng mở tài khoản được không?,은행에 가서 계좌를 개설하기 전에 예약을 잡는 것이 가능한가요?
+A033,account,zh,去银行开户前可以先预约吗？,은행에 계좌를 개설하기 전에 예약을 할 수 있나요?
+A033,account,ru,"Можно записаться заранее, чтобы открыть счёт в банке?",은행 계좌 개설을 위해 미리 예약할 수 있나요?
+A034,account,en,How do I print a copy of my bankbook?,내 통장 사본을 어떻게 출력하나요?
+A034,account,vi,Làm sao để in bản sao sổ tài khoản?,장부 사본을 인쇄하는 방법은?
+A034,account,zh,存折复印件怎么打印？,통장 사본을 어떻게 인쇄하나요?
+A034,account,ru,Как распечатать копию сберегательной книжки?,저축 통장 사본을 인쇄하는 방법은?
+A035,account,en,How do I check my balance in the app?,앱에서 잔액을 어떻게 확인하나요?
+A035,account,vi,Kiểm tra số dư trên app thế nào vậy?,앱에서 잔액을 어떻게 확인하시나요?
+A035,account,zh,在APP上怎么查余额？,앱에서 잔액을 어떻게 확인할 수 있나요?
+S001,savings,en,Can foreigners open an installment savings account?,외국인이 할부 저축계좌를 개설할 수 있나요?
+S001,savings,vi,Người nước ngoài có gửi tiết kiệm góp hàng tháng được không?,외국인이 매달 할부금을 저축할 수 있나요?
+S001,savings,zh,外国人可以办零存整取吗？,외국인은 소액 및 소액 예금과 일시불 인출을 신청할 수 있나요?
+S001,savings,ru,Могут ли иностранцы открыть накопительный вклад с ежемесячными взносами?,외국인이 월 납입금으로 저축 예금을 열 수 있나요?
+S002,savings,en,Are there any savings products just for foreigners?,외국인만을 위한 저축 상품이 있나요?
+S002,savings,vi,Có sản phẩm tiết kiệm nào dành riêng cho người nước ngoài không?,외국인을 위한 특별한 저축 상품이 있나요?
+S003,savings,en,What's the current interest rate on fixed deposits?,현재 정기예금의 이자율은 얼마인가요?
+S003,savings,vi,Lãi suất tiền gửi có kỳ hạn bây giờ là bao nhiêu?,정기예금의 현재 이자율은 얼마인가요?
+S004,savings,en,what's the interest rate?,이자율이 얼마인가요?
+S004,savings,vi,Lãi suất bao nhiêu vậy?,이자율은 얼마인가요?
+S005,savings,en,What's the minimum monthly amount for an installment savings account?,할부 저축 계좌의 최소 월 금액은 얼마인가요?
+S005,savings,vi,Gửi tiết kiệm góp thì tối thiểu mỗi tháng bao nhiêu?,할부 저축의 최소 월별 금액은 얼마인가요?
+S005,savings,zh,零存整取每个月最少存多少？,소액 입금과 전액 인출의 최소 월 할부금은 얼마인가요?
+S005,savings,ru,Какая минимальная сумма ежемесячного взноса по накопительному вкладу?,저축 예금의 최소 월 납입금액은 얼마인가요?
+S006,savings,en,Can I still join a savings plan if its maturity is later than my visa expiration?,저축 플랜의 만기가 비자 만료일보다 늦어도 가입할 수 있나요?
+S006,savings,vi,Nếu ngày đáo hạn tiết kiệm dài hơn hạn visa thì có được gửi không?,저축 만료일이 비자 유효기간보다 길어도 입금할 수 있나요?
+S006,savings,zh,如果储蓄到期日比签证到期还晚，能办吗？,저축 만기일이 비자 만료일보다 늦으면 신청할 수 있나요?
+S006,savings,ru,"Можно ли открыть вклад, если срок его окончания позже, чем истекает моя виза?",비자 만료보다 늦게 만료되면 보증금을 여는 것이 가능한가요?
+S007,savings,en,"If I cancel my 1-year savings halfway, what happens to the interest?",1년 저축을 중간에 취소하면 이자는 어떻게 되나요?
+S007,savings,vi,Tiết kiệm 1 năm mà rút giữa chừng thì tiền lãi tính sao?,1년 동안 저축했다가 중간에 인출하면 이자는 어떻게 계산되나요?
+S007,savings,zh,一年期的储蓄中途取出来，利息怎么算？,1년 저축을 중간에 인출하면 이자는 어떻게 계산되나요?
+S007,savings,ru,"Если закрыть годовой вклад досрочно, что будет с процентами?",연간 예치금이 조기 마감되면 이자는 어떻게 되나요?
+S008,savings,en,What's the difference between a deposit and an installment savings account?,예금과 할부 저축 계좌의 차이점은 무엇인가요?
+S008,savings,vi,Gửi tiết kiệm một lần và tiết kiệm góp khác nhau thế nào?,일회성 저축 예금과 할부 저축의 차이는 무엇인가요?
+S008,savings,zh,定期存款和零存整取有什么区别？,정기예금과 일시금 할부 예금의 차이점은 무엇인가요?
+S008,savings,ru,Чем отличается срочный вклад от накопительного?,정기예금과 저축예금의 차이는 무엇인가요?
+S009,savings,en,"Can you recommend a savings plan where I put in 100,000 won a month?",한 달에 10만 원을 넣는 저축 플랜을 추천해주실 수 있나요?
+S009,savings,vi,Gợi ý giúp mình gói tiết kiệm góp mỗi tháng 100 nghìn won với.,월 10만 원의 할부금으로 할인 패키지를 제안해 주세요.
+S009,savings,zh,推荐一个每月存10万韩元的储蓄产品吧,한 달에 10만 원을 절약할 수 있는 저축 상품을 추천해 주세요
+S009,savings,ru,"Посоветуйте накопительный вклад, куда можно вносить по 100 000 вон в месяц.",월 10만 원을 입금할 수 있는 저축 예금을 추천하세요.
+S010,savings,en,Will I lose money if I cancel my savings before going back home?,집에 돌아가기 전에 저축을 취소하면 돈을 잃게 되나요?
+S010,savings,vi,Về nước mà tất toán tiết kiệm trước hạn thì có bị thiệt không?,집에 돌아가서 저축을 조기 닫으면 손실을 입게 될까요?
+S010,savings,zh,回国前把储蓄解约会亏吗？,집에 돌아가기 전에 저축을 취소하면 손실이 발생할까요?
+S010,savings,ru,"Я потеряю деньги, если закрою вклад перед возвращением на родину?",집에 돌아가기 전에 보증금을 닫으면 돈을 잃게 되나요?
+S011,savings,en,Is interest on deposits taxed?,예금에 대한 이자가 과세되나요?
+S011,savings,vi,Tiền lãi tiết kiệm có bị đánh thuế không?,저축 이자는 과세 대상인가요?
+S011,savings,zh,存款利息要交税吗？,예금 이자에 세금이 부과되나요?
+S012,savings,en,Are there savings products with preferential rates for foreign workers?,외국인 노동자에게 우대금을 제공하는 저축 상품이 있나요?
+S012,savings,vi,Có sản phẩm tiết kiệm lãi suất ưu đãi cho lao động nước ngoài không?,외국인 근로자를 위한 우대 이자 절감 상품이 있나요?
+S012,savings,zh,有没有针对外国劳工的优惠利率产品？,외국인 근로자를 위한 우대 금리 상품이 있나요?
+S012,savings,ru,Есть ли вклады с льготной ставкой для иностранных работников?,외국인 노동자에게 우대 금리가 적용되는 예금이 있나요?
+S013,savings,en,"With a flexible savings account, can I deposit money whenever I want?",유연한 저축 계좌를 사용하면 언제든지 돈을 입금할 수 있나요?
+S013,savings,vi,Tiết kiệm tự do thì muốn gửi lúc nào cũng được hả?,자유롭게 저축하면 언제든지 입금할 수 있잖아요?
+S013,savings,zh,自由存的储蓄可以随时存钱吗？,언제든지 자유롭게 저장할 수 있나요?
+S013,savings,ru,На свободный накопительный счёт можно вносить деньги в любое время?,언제든지 무료 저축 계좌에 돈을 입금할 수 있나요?
+S014,savings,en,Does a fixed deposit renew automatically when it matures?,정기예금은 만기가 되면 자동으로 갱신되나요?
+S014,savings,vi,Tiền gửi có kỳ hạn đến hạn có tự động gia hạn không?,만기 시 정기예금이 자동으로 갱신되나요?
+S014,savings,ru,Срочный вклад автоматически продлевается после окончания срока?,정기예금은 기간이 끝난 후 자동으로 갱신되나요?
+S015,savings,en,Can I sign up for a savings account through the app?,앱을 통해 저축 계좌를 신청할 수 있나요?
+S015,savings,vi,Có thể mở sổ tiết kiệm qua app không?,앱을 통해 저축 장부를 여는 것이 가능한가요?
+S015,savings,zh,能用APP办储蓄吗？,앱으로 저축 신청을 할 수 있나요?
+S015,savings,ru,Можно оформить вклад через приложение?,앱으로 보증금을 열 수 있나요?
+S016,savings,en,Are foreigners' deposits protected by deposit insurance too?,외국인 예금도 예금 보험으로 보호되나요?
+S016,savings,vi,Tiền gửi của người nước ngoài có được bảo hiểm tiền gửi không?,외국인 예금은 예금 보험에 포함되나요?
+S016,savings,zh,外国人的存款也受存款保险保护吗？,외국인의 예금도 예금 보험으로 보호되나요?
+S016,savings,ru,Вклады иностранцев тоже застрахованы?,해외 예금도 보험에 가입되나요?
+S017,savings,en,Can international students open a fixed deposit?,국제 학생들이 정기예금을 개설할 수 있나요?
+S017,savings,vi,Du học sinh có gửi tiết kiệm có kỳ hạn được không?,국제 학생이 기간제 저축 예금을 할 수 있나요?
+S017,savings,zh,留学生可以存定期吗？,국제 학생도 정기예금을 예금할 수 있나요?
+S017,savings,ru,Иностранные студенты могут открыть срочный вклад?,국제 학생도 긴급 예치금을 열 수 있나요?
+S018,savings,en,How can I check when my savings will mature?,제 저축이 언제 만기일지 어떻게 확인할 수 있나요?
+S018,savings,vi,Làm sao xem ngày đáo hạn sổ tiết kiệm?,저축장의 만기일을 어떻게 확인할 수 있나요?
+S018,savings,zh,怎么查储蓄的到期日？,저축 대금의 만기일을 어떻게 확인하나요?
+S018,savings,ru,Как узнать дату окончания вклада?,보증금 종료일을 어떻게 알 수 있나요?
+S019,savings,en,"Do you have short-term savings, like 6 months?",6개월 정도의 단기 저축이 있나요?
+S019,savings,vi,Có gói tiết kiệm ngắn hạn 6 tháng không?,6개월 단기 저축 패키지가 있나요?
+S019,savings,zh,有六个月的短期储蓄吗？,6개월 단기 저축 방법이 있나요?
+S019,savings,ru,"Есть краткосрочные вклады, например на 6 месяцев?",예를 들어 6개월짜리 단기 예금도 있나요?
+S020,savings,en,Do I get a higher savings rate if I use overseas remittance often?,해외 송금을 자주 사용하면 더 높은 저축 비율을 받을 수 있나요?
+S020,savings,vi,Nếu hay chuyển tiền ra nước ngoài thì lãi suất tiết kiệm có cao hơn không?,"자주 해외로 돈을 이체한다면, 저축 이자율이 더 높나요?"
+S020,savings,zh,经常用海外汇款的话，储蓄利率会更高吗？,해외로 자주 송금하면 저축 이자율이 더 높아질까요?
+S020,savings,ru,"Если я часто делаю переводы за границу, мне дадут повышенную ставку по вкладу?",해외로 자주 이체하면 예금 금리가 인상되나요?
+S021,savings,en,Can I make a deposit in US dollars?,미국 달러로 입금할 수 있나요?
+S021,savings,vi,Có gửi tiết kiệm bằng đô la được không?,달러로 돈을 절약할 수 있을까요?
+S021,savings,zh,可以存美元存款吗？,미국 달러를 입금할 수 있나요?
+S021,savings,ru,Можно открыть вклад в долларах?,달러로 예치금을 열 수 있나요?
+S022,savings,en,What's the interest on a foreign currency deposit?,외화 예치금의 이자는 얼마인가요?
+S022,savings,vi,Tiền gửi ngoại tệ lãi bao nhiêu?,외화 예치로 얼마나 이자가 발생하나요?
+S022,savings,zh,外币存款利息多少？,외화 예금 이자는 얼마인가요?
+S022,savings,ru,Какой процент по валютному вкладу?,외화 예치금의 이자율은 얼마인가요?
+S023,savings,en,When do I receive the interest on my savings?,제 저축금에 대한 이자를 언제 받나요?
+S023,savings,vi,Khi nào thì nhận được tiền lãi tiết kiệm?,저축 이자를 언제 받게 되나요?
+S023,savings,zh,储蓄的利息什么时候到账？,저축 이자는 언제 적립되나요?
+S023,savings,ru,Когда начисляются проценты по вкладу?,예금에 대한 이자는 언제 발생하나요?
+S024,savings,en,What happens if I miss one month of my savings payment?,저축금 납부금을 한 달 놓치면 어떻게 되나요?
+S024,savings,vi,Nếu một tháng không đóng tiền tiết kiệm thì sao?,한 달 동안 저축금을 안 갚으면 어쩌죠?
+S024,savings,zh,有一个月没存进去会怎么样？,한 달 동안 입금하지 않으면 어떻게 되나요?
+S024,savings,ru,"Что будет, если один месяц не внести деньги на накопительный вклад?",한 달 동안 저축 예금에 돈을 예치하지 않으면 어떻게 되나요?
+S025,savings,en,Do I need my ARC to open a fixed deposit too?,정기예금을 개설하려면 ARC가 꼭 필요한가요?
+S025,savings,vi,Gửi tiết kiệm cũng cần thẻ người nước ngoài à?,저축 예금을 위해 외국인 카드도 필요한가요?
+S025,savings,zh,存定期也需要外国人登录证吗？,정기예금에도 외국인 등록 카드가 꼭 필요한가요?
+S025,savings,ru,Для оформления срочного вклада тоже нужна ID-карта иностранца?,긴급 예치금을 열려면 외국인 신분증도 필요한가요?
+S026,savings,en,Can foreigners join tax-free savings plans?,외국인도 면세 저축 플랜에 가입할 수 있나요?
+S026,savings,vi,Người nước ngoài có tham gia tiết kiệm miễn thuế được không?,외국인도 세금 면제 저축에 참여할 수 있나요?
+S026,savings,zh,外国人能办免税储蓄吗？,외국인이 면세 저축을 신청할 수 있나요?
+S026,savings,ru,Могут ли иностранцы открыть вклад без налога на проценты?,외국인이 이자세 없이 예금을 열 수 있나요?
+S027,savings,en,Can foreigners apply for youth savings accounts?,외국인도 청소년 저축 계좌를 신청할 수 있나요?
+S027,savings,vi,Người nước ngoài có đăng ký tiết kiệm dành cho thanh niên được không?,외국인도 청소년 저축금에 등록할 수 있나요?
+S027,savings,zh,外国人可以申请青年储蓄吗？,외국인도 청년 저축 계좌를 신청할 수 있나요?
+S027,savings,ru,Могут ли иностранцы подать заявку на молодёжный накопительный вклад?,외국인이 청년 저축 예치금을 신청할 수 있나요?
+S028,savings,en,What's the minimum amount for a fixed deposit?,정기예금의 최소 금액은 얼마인가요?
+S028,savings,vi,Gửi tiết kiệm có kỳ hạn tối thiểu bao nhiêu tiền?,최소 정기 저축 예치금은 얼마인가요?
+S029,savings,en,How do I set up automatic transfers to my savings account?,저축 계좌로 자동 이체를 설정하려면 어떻게 하나요?
+S029,savings,vi,Cài đặt tự động chuyển tiền vào sổ tiết kiệm như thế nào?,저축장부로 자동 이체를 설정하는 방법은 무엇인가요?
+S029,savings,zh,储蓄怎么设置自动转账？,저축을 위한 자동 이체는 어떻게 설정하나요?
+S029,savings,ru,Как настроить автоматический перевод на накопительный вклад?,저축예금으로 자동 이체를 설정하는 방법은?
+S030,savings,en,Is there a penalty for withdrawing a deposit early?,예금을 조기 인출하면 벌금이 있나요?
+S030,savings,vi,Rút tiền gửi trước hạn có bị phạt phí không?,예금을 조기 인출하면 벌금이 부과되나요?
+S030,savings,zh,存款提前取出有手续费吗？,예금 조기 출금에 수수료가 있나요?
+S030,savings,ru,Есть ли штраф за досрочное снятие вклада?,예치금을 조기 인출하면 벌금이 부과되나요?
+S031,savings,en,Where does the money go when my savings matures?,저축이 만기되면 그 돈은 어디로 가나요?
+S031,savings,vi,Tiết kiệm đáo hạn thì tiền chuyển vào đâu?,저축이 만기되면 돈은 어디로 가나요?
+S031,savings,ru,"Куда переводятся деньги, когда заканчивается срок вклада?",예금 기간이 끝나면 돈은 어디로 이체되나요?
+S032,savings,en,Can you compare deposit products with high interest rates?,높은 이자율을 가진 예금 상품을 비교해 볼 수 있나요?
+S032,savings,vi,So sánh giúp mình mấy gói tiết kiệm lãi suất cao với.,고금리 저축 패키지들을 비교해 보시는 데 도와주세요.
+S032,savings,zh,帮我比较一下高利率的存款产品,고금리 예금 상품을 비교하는 데 도움을 주세요
+S032,savings,ru,"Сравните, пожалуйста, вклады с высокой процентной ставкой.",높은 이자율의 예금을 비교해 주세요.
+S033,savings,en,Can I keep my savings account after I leave Korea?,한국을 떠난 후에도 저축 계좌를 유지할 수 있나요?
+S033,savings,vi,Về nước rồi có giữ sổ tiết kiệm tiếp được không?,베트남으로 돌아온 후에도 저축장을 계속 보관할 수 있나요?
+S033,savings,zh,出境以后储蓄还能继续保留吗？,출국 후에도 저축을 유지할 수 있나요?
+S033,savings,ru,Можно сохранить вклад после отъезда из Кореи?,한국을 떠난 후에도 보증금을 그대로 받을 수 있나요?
+S034,savings,en,How much interest would I get on 10 million won for a year?,"1년 동안 1,000만 원이자면 얼마나 받을 수 있나요?"
+S034,savings,vi,Gửi 10 triệu won trong 1 năm thì được bao nhiêu tiền lãi?,"1년에 1,000만 원을 예치하면 얼마나 이자를 벌나요?"
+S034,savings,zh,存1000万韩元一年能拿多少利息？,"1년에 1,000만 원을 예치하면 얼마나 이자를 벌 수 있나요?"
+S034,savings,ru,"Сколько процентов я получу, если положу 10 миллионов вон на год?","연간 1,000만 원을 예치하면 이자가 얼마인가요?"
+S035,savings,en,Do I need a separate account for installment savings?,할부 저축을 위해 별도의 계좌가 필요한가요?
+S035,savings,vi,Gửi tiết kiệm góp có phải mở sổ riêng không?,할부 저축을 위해 별도의 저축 계좌를 개설해야 하나요?
+S035,savings,zh,零存整取需要另开一个账户吗？,"소액 입금을 위해 별도의 계좌를 개설해야 하나요, 아니면 일시불로 인출해야 하나요?"
+S035,savings,ru,Для накопительного вклада нужно открывать отдельный счёт?,저축 예금을 위해 별도의 계좌를 개설해야 하나요?
+R001,remittance,en,How much is the fee to send money to Vietnam?,베트남으로 돈을 보내는 데 드는 수수료는 얼마인가요?
+R001,remittance,vi,Chuyển tiền về Việt Nam mất phí bao nhiêu?,베트남으로 돈을 이체하는 데 비용이 얼마나 들까요?
+R001,remittance,zh,往越南汇款手续费多少？,베트남으로의 송금 수수료는 얼마인가요?
+R001,remittance,ru,Какая комиссия за перевод денег во Вьетнам?,베트남으로 돈을 송금할 때 수수료는 얼마인가요?
+R002,remittance,en,What's the limit for sending money abroad?,해외로 송금할 수 있는 한도는 얼마인가요?
+R002,remittance,vi,Hạn mức chuyển tiền ra nước ngoài là bao nhiêu?,해외로 돈을 이체할 수 있는 한도는 얼마인가요?
+R002,remittance,zh,海外汇款的限额是多少？,해외 송금의 한도는 얼마인가요?
+R002,remittance,ru,Какой лимит на переводы за границу?,해외 편입 한도는 얼마인가요?
+R003,remittance,en,How many days does it take to send money to China?,중국으로 돈을 보내는 데 며칠이 걸리나요?
+R003,remittance,ru,Сколько дней идёт перевод в Китай?,중국으로의 이송은 며칠 걸리나요?
+R004,remittance,en,Can I send money overseas using the app?,앱을 통해 해외로 돈을 보낼 수 있나요?
+R004,remittance,vi,Có chuyển tiền ra nước ngoài bằng app được không?,앱을 사용해 해외로 돈을 이체하는 것이 가능한가요?
+R004,remittance,zh,可以用APP汇款到国外吗？,앱을 사용해 해외로 돈을 보낼 수 있나요?
+R004,remittance,ru,Можно отправить деньги за границу через приложение?,앱을 통해 해외로 돈을 보내는 것이 가능한가요?
+R005,remittance,en,What's the cheapest way to send my salary back home?,월급을 집으로 보내는 가장 저렴한 방법은 무엇인가요?
+R005,remittance,vi,Cách rẻ nhất để gửi lương về quê là gì?,급여를 고향으로 보내는 가장 저렴한 방법은 무엇인가요?
+R006,remittance,en,What info do I need to send money abroad?,해외로 돈을 보내려면 어떤 정보가 필요한가요?
+R006,remittance,vi,Chuyển tiền quốc tế cần những thông tin gì?,국제 송금에 필요한 정보는 무엇인가요?
+R006,remittance,zh,海外汇款需要哪些信息？,해외 송금에 필요한 정보는 무엇인가요?
+R006,remittance,ru,Какие данные нужны для международного перевода?,국제 번역에는 어떤 데이터가 필요한가요?
+R007,remittance,en,What is a SWIFT code?,SWIFT 코드란 무엇인가요?
+R008,remittance,en,I entered the wrong recipient account number. What do I do?,수신자 계좌 번호를 잘못 입력했습니다. 어떻게 해야 하나요?
+R008,remittance,vi,"Mình ghi sai số tài khoản người nhận rồi, phải làm sao?","수신자의 계좌 번호를 잘못 입력했는데, 어떻게 해야 할까요?"
+R008,remittance,zh,收款人账号填错了，怎么办？,수신자의 계좌 번호가 틀렸다면 어떻게 해야 하나요?
+R009,remittance,en,"Can I send more than $50,000 a year?",연간 5만 달러 이상을 보낼 수 있나요?
+R009,remittance,vi,Một năm gửi hơn 50 nghìn đô có được không?,1년에 5만 달러 이상을 입금하는 것이 허용되나요?
+R009,remittance,zh,一年汇超过5万美元可以吗？,1년에 5만 달러 이상을 보내도 괜찮을까요?
+R010,remittance,en,Can I set up automatic monthly transfers to my family in the Philippines?,필리핀에 있는 가족에게 매달 자동 이체를 설정할 수 있나요?
+R010,remittance,vi,Có cài chuyển tiền tự động hàng tháng cho gia đình ở Philippines được không?,필리핀 가정을 위해 자동 월간 송금을 설정할 수 있나요?
+R010,remittance,zh,能设置每月自动给菲律宾的家人汇款吗？,필리핀에 있는 가족 구성원에게 매달 자동 송금을 설정할 수 있나요?
+R010,remittance,ru,Можно настроить автоматический ежемесячный перевод семье на Филиппины?,필리핀으로 가족 월별 자동 이체를 설정할 수 있나요?
+R011,remittance,en,How do I receive money someone sends me from abroad?,해외에서 누군가가 보내준 돈을 어떻게 받을 수 있나요?
+R011,remittance,vi,Người ở nước ngoài gửi tiền cho mình thì nhận thế nào?,해외에서 자신에게 돈을 보내는 사람들은 그것을 어떻게 받나요?
+R011,remittance,zh,国外有人给我汇钱，我怎么收？,"해외에서 누군가가 저에게 돈을 보내면, 저는 그 돈을 어떻게 받나요?"
+R011,remittance,ru,"Как получить деньги, которые мне отправили из-за границы?",해외에서 저에게 돈을 송금받으려면 어떻게 해야 하나요?
+R012,remittance,en,Is there a fee to receive money from overseas?,해외에서 돈을 받는 데 수수료가 있나요?
+R012,remittance,vi,Nhận tiền từ nước ngoài có mất phí không?,해외에서 돈을 받을 때 수수료가 있나요?
+R012,remittance,zh,收国外汇款要手续费吗？,해외에서 송금을 받을 때 수수료가 있나요?
+R012,remittance,ru,Есть ли комиссия за получение перевода из-за границы?,해외에서 이체를 받을 때 수수료가 있나요?
+R013,remittance,en,Where's the cheapest place to exchange money?,환전할 수 있는 가장 저렴한 곳이 어디인가요?
+R013,remittance,vi,Đổi tiền ở đâu là rẻ nhất?,돈을 환전할 수 있는 가장 저렴한 곳은 어디인가요?
+R013,remittance,zh,在哪里换钱最划算？,돈을 환전하기에 가장 좋은 곳은 어디인가요?
+R013,remittance,ru,Где выгоднее всего обменять деньги?,어디에서 돈을 교환하는 것이 가장 수익성이 좋을까요?
+R014,remittance,en,What's the dollar exchange rate today?,오늘날 달러 환율은 얼마인가요?
+R014,remittance,zh,今天美元汇率多少？,오늘날 미국 달러의 환율은 얼마인가요?
+R015,remittance,en,Can I exchange won for Vietnamese dong?,원을 베트남 동으로 교환할 수 있나요?
+R015,remittance,vi,Đổi tiền won sang tiền đồng Việt Nam được không?,원을 베트남 동으로 환전할 수 있나요?
+R015,remittance,zh,韩元能换成越南盾吗？,한국 원을 베트남동으로 교환할 수 있나요?
+R015,remittance,ru,Можно поменять воны на вьетнамские донги?,그것들을 베트남 동으로 교환할 수 있나요?
+R016,remittance,en,Is exchanging money at the airport more expensive than at a bank?,공항에서 돈을 교환하는 것이 은행에서 교환하는 것보다 더 비싸나요?
+R016,remittance,vi,Đổi tiền ở sân bay có đắt hơn ngân hàng không?,공항에서 환전하는 것이 은행보다 더 비싸나요?
+R016,remittance,zh,机场换汇比银行贵吗？,공항에서의 환전이 은행보다 더 비싸나요?
+R017,remittance,en,I sent money but it hasn't arrived yet.,돈을 보냈는데 아직 도착하지 않았어요.
+R017,remittance,vi,Mình chuyển tiền rồi mà vẫn chưa tới.,돈을 이체했는데도 아직 도착하지 않았어요.
+R017,remittance,zh,我汇了款，但对方还没收到。,제가 돈을 이체했는데도 상대방은 아직 받지 못했어요.
+R017,remittance,ru,"Я отправил деньги, но они до сих пор не пришли.",돈은 보냈는데 아직 도착하지 않았어요.
+R018,remittance,en,Can I cancel an international transfer?,국제 환승을 취소할 수 있나요?
+R018,remittance,vi,Có hủy lệnh chuyển tiền quốc tế được không?,국제 송금 주문을 취소할 수 있나요?
+R018,remittance,zh,海外汇款可以取消吗？,해외 송금은 취소될 수 있나요?
+R018,remittance,ru,Можно отменить международный перевод?,국제 이동이 취소될 수 있나요?
+R019,remittance,en,How do I get a receipt for my overseas transfer?,해외 이체 영수증은 어떻게 받나요?
+R019,remittance,vi,Lấy biên lai chuyển tiền quốc tế ở đâu?,국제 송금 영수증은 어디서 받을 수 있나요?
+R019,remittance,zh,海外汇款的凭证怎么拿？,해외 송금 바우처는 어떻게 받나요?
+R019,remittance,ru,Как получить квитанцию о переводе за границу?,해외로 이송 신청을 위한 영수증을 어떻게 받나요?
+R020,remittance,en,Do I need my ARC to send money abroad?,해외로 송금할 때 ARC가 꼭 필요한가요?
+R020,remittance,vi,Chuyển tiền ra nước ngoài có cần thẻ người nước ngoài không?,해외로 돈을 이체하려면 외국인 카드가 필요한가요?
+R020,remittance,zh,汇款需要外国人登录证吗？,송금을 위해 외국인 등록증이 필요한가요?
+R020,remittance,ru,Нужна ли ID-карта иностранца для перевода денег за границу?,해외로 돈을 이체할 때 외국인 신분증이 필요한가요?
+R021,remittance,en,Can I send money to Nepal too?,네팔에도 돈을 보낼 수 있나요?
+R021,remittance,vi,Gửi tiền đi Nepal có được không?,네팔로 돈을 보내는 것이 가능한가요?
+R021,remittance,ru,В Непал тоже можно отправить деньги?,네팔로 돈을 보내는 것도 가능한가요?
+R022,remittance,en,What account details should I give someone overseas so they can send me money?,해외에 있는 사람에게 어떤 계좌 정보를 알려줘야 돈을 보내게 될까요?
+R022,remittance,vi,Muốn nhận tiền từ nước ngoài thì phải đưa thông tin tài khoản gì?,해외에서 돈을 받으려면 어떤 계좌 정보를 제공해야 하나요?
+R022,remittance,zh,要从国外收款，我应该提供哪些账户信息？,해외에서 결제를 받으려면 어떤 계좌 정보를 제공해야 하나요?
+R023,remittance,en,Is there any way to get a discount on transfer fees?,이체 수수료를 할인받을 수 있는 방법이 있을까요?
+R023,remittance,vi,Có cách nào được giảm phí chuyển tiền không?,이체 수수료를 줄일 수 있는 방법이 있을까요?
+R023,remittance,zh,汇款手续费有优惠的方法吗？,송금 수수료 할인이 있나요?
+R024,remittance,en,Is it safe to use a remittance app instead of a bank?,은행 대신 송금 앱을 사용하는 것이 안전한가요?
+R024,remittance,zh,不用银行，用汇款APP安全吗？,은행을 사용하지 않고 송금 앱을 사용하는 것이 안전한가요?
+R025,remittance,en,Do I have to go to a bank counter to send money to Uzbekistan?,우즈베키스탄으로 돈을 보내려면 은행 카운터에 가야 하나요?
+R025,remittance,vi,Chuyển tiền sang Uzbekistan có phải ra quầy ngân hàng không?,우즈베키스탄으로 송금하려면 은행 카운터에 가야 하나요?
+R025,remittance,zh,汇款到乌兹别克斯坦必须去柜台办吗？,우즈베키스탄으로 송금하려면 카운터에 가야 하나요?
+R025,remittance,ru,"Чтобы отправить деньги в Узбекистан, нужно идти в отделение банка?",우즈베키스탄으로 돈을 보내려면 은행 지점에 가야 하나요?
+R026,remittance,en,Can I send small amounts abroad?,소액을 해외로 보낼 수 있나요?
+R026,remittance,vi,Chuyển số tiền nhỏ ra nước ngoài được không?,소액의 금액을 해외로 이체하는 것이 가능할까요?
+R026,remittance,ru,Можно переводить за границу небольшие суммы?,소액의 금액을 해외로 이체하는 것이 가능한가요?
+R027,remittance,en,"Which exchange rate is applied when I send money, and from what time?","돈을 보낼 때 어떤 환율이 적용되며, 언제부터 적용되나요?"
+R027,remittance,vi,Khi chuyển tiền thì tỷ giá được tính theo thời điểm nào?,돈을 이체할 때 환율은 언제 계산되나요?
+R027,remittance,zh,汇款时汇率按什么时候的算？,송금 환율은 언제 계산되나요?
+R027,remittance,ru,По курсу на какой момент рассчитывается перевод?,이체는 언제 환율로 계산되나요?
+R028,remittance,en,Do I need the recipient's address to send money to a foreign account?,해외 계좌로 돈을 보내려면 수취인의 주소가 꼭 필요한가요?
+R028,remittance,ru,Нужен ли адрес получателя для перевода на зарубежный счёт?,해외 계좌로 이체할 때 수신자의 주소가 꼭 필요한가요?
+R029,remittance,en,Do I need to designate a main bank for overseas remittance?,해외 송금을 위해 주요 은행을 지정해야 하나요?
+R029,remittance,vi,Chuyển tiền quốc tế có phải đăng ký ngân hàng giao dịch chỉ định không?,국제 송금을 하려면 지정된 거래 은행에 등록해야 하나요?
+R029,remittance,zh,海外汇款需要指定交易银行吗？,해외 송금을 위해 거래 은행을 지정해야 하나요?
+R029,remittance,ru,Нужно ли выбирать основной банк для переводов за границу?,해외 이체를 할 때 주요 은행을 선택해야 하나요?
+R030,remittance,en,Can I send money abroad on weekends?,주말에 해외로 돈을 보낼 수 있나요?
+R030,remittance,vi,Cuối tuần có chuyển tiền quốc tế được không?,주말에 해외로 송금하는 것이 가능한가요?
+R030,remittance,ru,Можно делать международные переводы в выходные?,주말에 국제 송금이 가능한가요?
+R031,remittance,en,Can the recipient get the money in their local currency?,수령인이 자국 통화로 돈을 받을 수 있나요?
+R031,remittance,vi,Người nhận có nhận được bằng tiền nước họ không?,수신자가 자신의 통화로 받나요?
+R031,remittance,zh,可以让对方收到当地货币吗？,상대방이 현지 화폐를 받을 수 있나요?
+R031,remittance,ru,Может ли получатель получить деньги в своей местной валюте?,수령인이 현지 통화로 돈을 받을 수 있나요?
+R032,remittance,en,Can I change my leftover won into dollars when I leave Korea?,한국을 떠날 때 남은 원을 달러로 환전할 수 있나요?
+R032,remittance,vi,Lúc về nước có đổi số won còn lại sang đô được không?,집에 돌아오면 남은 원을 달러로 환전할 수 있나요?
+R032,remittance,zh,出境时剩下的韩元能换成美元吗？,출국 시 남은 한국원을 미국 달러로 환전할 수 있나요?
+R032,remittance,ru,Можно обменять оставшиеся воны на доллары при отъезде?,출발 시 남은 원을 달러로 교환할 수 있나요?
+R033,remittance,en,What is an intermediary bank fee?,중개 은행 수수료란 무엇인가요?
+R033,remittance,ru,Что такое комиссия банка-посредника?,중개 은행의 수수료는 얼마인가요?
+R034,remittance,en,What happens if the money I sent abroad gets returned?,해외로 보낸 돈이 돌려받으면 어떻게 되나요?
+R034,remittance,vi,Nếu tiền gửi ra nước ngoài bị trả lại thì sao?,해외 예금이 반송되면 어떻게 되나요?
+R034,remittance,zh,汇到国外的钱被退回来了会怎么样？,해외로 송금된 돈이 반환되면 어떻게 되나요?
+R035,remittance,en,Is there a branch where I can exchange money into Thai baht?,태국 바트로 환전할 수 있는 지점이 있나요?
+R035,remittance,vi,Có chi nhánh nào đổi được tiền baht Thái không?,태국 바트를 환전할 수 있는 지점이 있나요?
+O001,other,en,Can I get a loan?,대출을 받을 수 있나요?
+O001,other,vi,Mình vay tiền được không?,돈 빌릴 수 있을까요?
+O001,other,ru,Можно взять кредит?,대출을 받는 것이 가능한가요?
+O002,other,en,Can foreigners get a personal credit loan?,외국인도 개인 신용 대출을 받을 수 있나요?
+O002,other,vi,Người nước ngoài có vay tín chấp được không?,외국인이 무담보 대출을 빌릴 수 있나요?
+O002,other,zh,外国人可以办信用贷款吗？,외국인도 개인 대출을 신청할 수 있나요?
+O002,other,ru,Могут ли иностранцы получить потребительский кредит?,외국인도 소비자 대출을 받을 수 있나요?
+O003,other,en,What's the interest rate on loans?,대출 이자율은 얼마인가요?
+O003,other,ru,Какая процентная ставка по кредиту?,대출의 이자율은 얼마인가요?
+O004,other,en,Can foreigners get a jeonse deposit loan?,외국인도 전세예금 대출을 받을 수 있나요?
+O004,other,vi,Người nước ngoài có vay tiền đặt cọc thuê nhà jeonse được không?,외국인이 전세집을 임대하기 위해 보증금을 빌릴 수 있나요?
+O004,other,zh,外国人能申请全租房贷款吗？,외국인도 전액 임대 대출을 신청할 수 있나요?
+O004,other,ru,Могут ли иностранцы получить кредит на депозит чонсе?,외국인이 청세(chongse) 예치금으로 대출을 받을 수 있나요?
+O005,other,en,Can I borrow money using my savings as collateral?,저축을 담보로 돈을 빌릴 수 있나요?
+O005,other,vi,Có thể thế chấp sổ tiết kiệm để vay tiền không?,저축 장부를 담보로 대출할 수 있나요?
+O005,other,zh,可以用储蓄做抵押贷款吗？,저축을 대출 담보로 사용할 수 있나요?
+O005,other,ru,Можно взять кредит под залог вклада?,보증금으로 담보된 대출을 받는 것이 가능한가요?
+O006,other,en,Can I get a credit card?,신용카드를 받을 수 있나요?
+O007,other,en,What's the credit limit on foreigners' credit cards?,외국인 신용카드의 신용 한도는 얼마인가요?
+O007,other,vi,Hạn mức thẻ tín dụng cho người nước ngoài là bao nhiêu?,외국인의 신용카드 한도는 얼마인가요?
+O007,other,zh,外国人信用卡额度是多少？,외국인의 신용 한도는 얼마인가요?
+O007,other,ru,Какой кредитный лимит по картам для иностранцев?,외국인 카드 신용 한도는 얼마인가요?
+O008,other,en,"If I'm late on my credit card payments, will it affect my visa?",신용카드 결제가 늦으면 제 비자에 영향을 미치나요?
+O008,other,vi,Trả chậm thẻ tín dụng có ảnh hưởng tới visa không?,신용카드 납부가 연기되면 비자에 영향이 있나요?
+O008,other,zh,信用卡逾期会影响签证吗？,연체 신용카드가 비자에 영향을 미치나요?
+O008,other,ru,"Если я просрочу платёж по кредитной карте, это повлияет на визу?",신용카드 결제를 놓치면 제 비자에 영향을 미치나요?
+O009,other,en,Do foreigners have to join national health insurance?,외국인도 국가 건강 보험에 가입해야 하나요?
+O009,other,vi,Người nước ngoài có bắt buộc tham gia bảo hiểm y tế không?,외국인은 건강 보험에 가입해야 하나요?
+O009,other,zh,外国人必须加入健康保险吗？,외국인도 건강 보험에 가입해야 하나요?
+O009,other,ru,Иностранцы обязаны оформлять национальную медицинскую страховку?,외국인은 국가 건강 보험을 가입해야 하나요?
+O010,other,en,Can foreigners get private medical insurance?,외국인도 민간 의료 보험을 받을 수 있나요?
+O010,other,vi,Người nước ngoài có mua bảo hiểm chi phí y tế được không?,외국인도 건강 보험을 가입할 수 있나요?
+O010,other,zh,外国人可以买实损医疗保险吗？,외국인이 실제 손실 의료 보험을 가입할 수 있나요?
+O010,other,ru,Могут ли иностранцы купить частную медицинскую страховку?,외국인도 개인 건강 보험을 가입할 수 있나요?
+O011,other,en,Where can I get car insurance?,자동차 보험은 어디서 받을 수 있나요?
+O011,other,vi,Mua bảo hiểm ô tô ở đâu?,자동차 보험은 어디서 살 수 있나요?
+O011,other,ru,Где оформить автостраховку?,자동차 보험은 어디에서 가입할 수 있나요?
+O012,other,en,Can foreigners buy Korean stocks?,외국인도 한국 주식을 살 수 있나요?
+O013,other,en,I want to invest in a fund.,펀드에 투자하고 싶습니다.
+O013,other,vi,Mình muốn mua chứng chỉ quỹ.,펀드 증서를 사고 싶어요.
+O013,other,zh,我想买基金。,저는 자금을 사고 싶습니다.
+O013,other,ru,Хочу вложиться в фонд.,저는 그 펀드에 투자하고 싶습니다.
+O014,other,en,Is it okay to buy Bitcoin?,비트코인을 사도 괜찮을까요?
+O014,other,vi,Mua bitcoin có ổn không?,비트코인을 사는 게 괜찮을까요?
+O014,other,zh,可以买比特币吗？,비트코인을 살 수 있나요?
+O014,other,ru,Можно ли покупать биткоин?,비트코인을 구매하는 것이 가능한가요?
+O015,other,en,How do I extend my visa?,비자를 어떻게 연장하나요?
+O015,other,vi,Gia hạn visa thế nào?,비자를 연장하는 방법은?
+O016,other,en,Do I need a bank balance certificate to extend my stay?,체류 기간을 연장하려면 은행 잔액 증명서가 필요한가요?
+O016,other,vi,Gia hạn thời gian lưu trú có cần giấy xác nhận số dư không?,체류 기간을 연장하려면 잔액 확인서가 꼭 필요한가요?
+O016,other,zh,延长滞留期限需要存款证明吗？,체류 기간을 연장하려면 예치증이 필요한가요?
+O016,other,ru,Нужна ли справка об остатке на счёте для продления срока пребывания?,체류 기간을 연장하려면 계좌 잔액 증명서가 필요한가요?
+O017,other,en,Where do I get my ARC reissued?,ARC는 어디서 재발급받을 수 있나요?
+O017,other,vi,Làm lại thẻ người nước ngoài ở đâu?,외국인 카드를 재발급할 곳은 어디인가요?
+O017,other,zh,外国人登录证在哪里补办？,외국인 등록증은 어디서 다시 발급할 수 있나요?
+O017,other,ru,Где переоформить ID-карту иностранца?,외국인 신분증은 어디서 재발급하나요?
+O018,other,en,What do I need to switch to an E-7 visa?,E-7 비자로 전환하려면 무엇이 필요한가요?
+O018,other,zh,想换E-7签证需要什么？,E-7 비자로 변경하려면 무엇을 변경해야 하나요?
+O019,other,en,What do I need to get a phone plan as a foreigner?,외국인으로서 전화 요금제를 받으려면 무엇이 필요한가요?
+O019,other,vi,Người nước ngoài đăng ký số điện thoại cần những gì?,외국인이 전화번호를 등록하려면 무엇이 필요한가요?
+O019,other,zh,外国人办手机号需要什么？,외국인이 휴대폰 번호를 받으려면 무엇이 필요한가요?
+O019,other,ru,"Что нужно иностранцу, чтобы подключить мобильную связь?",외국인이 모바일 통신에 연결하려면 무엇이 필요할까요?
+O020,other,en,Where can I buy a prepaid SIM card?,선불 SIM 카드는 어디서 살 수 있나요?
+O020,other,vi,Mua sim trả trước ở đâu?,선불 SIM은 어디서 살 수 있나요?
+O020,other,zh,预付费SIM卡在哪里买？,선불 SIM 카드를 어디서 살 수 있나요?
+O021,other,en,How much is a typical deposit for a monthly-rent apartment?,월세 아파트의 일반적인 보증금은 얼마인가요?
+O021,other,vi,Thuê nhà theo tháng thì tiền cọc thường bao nhiêu?,월세 보증금은 보통 얼마인가요?
+O021,other,zh,租月租房一般押金要多少？,월별 임대 주택을 임대할 때 일반적인 보증금은 얼마인가요?
+O021,other,ru,Какой обычно залог при аренде квартиры с помесячной оплатой?,월 납부금으로 아파트를 임대할 때 보통 보증금은 얼마인가요?
+O022,other,en,How can I avoid jeonse rental scams?,전세 임대 사기를 어떻게 피할 수 있나요?
+O022,other,vi,Làm sao để không bị lừa khi thuê nhà jeonse?,전세 집을 임대할 때 사기를 피하는 방법은?
+O022,other,zh,怎样才能避免全租诈骗？,전액 임대료 사기를 어떻게 피할 수 있을까요?
+O022,other,ru,Как не стать жертвой мошенничества с арендой чонсе?,춘세이 임대 사기의 피해자가 되지 않으려면 어떻게 해야 하나요?
+O023,other,en,Is there an interpreter service when signing a lease at a real estate agency?,부동산 중개업체에서 임대 계약을 할 때 통역사 서비스가 있나요?
+O023,other,vi,Lúc ký hợp đồng nhà ở văn phòng bất động sản có dịch vụ phiên dịch không?,부동산 사무소 주택 계약서에 서명할 때 통역 서비스가 있나요?
+O023,other,zh,在房产中介签合同时有翻译服务吗？,부동산 중개인과 계약을 체결할 때 번역 서비스가 있나요?
+O023,other,ru,Есть ли услуги переводчика при заключении договора в агентстве недвижимости?,부동산 중개업체에서 계약을 체결할 때 통역사 서비스가 있나요?
+O024,other,en,Can you recommend a good restaurant nearby?,근처에 좋은 식당 추천해주실 수 있나요?
+O024,other,vi,Gợi ý quán ăn ngon gần đây với.,근처에서 좋은 식당을 추천해 주세요.
+O024,other,zh,推荐一下附近好吃的餐厅,근처 좋은 레스토랑 추천해 주세요
+O024,other,ru,Посоветуйте хороший ресторан поблизости.,근처에 좋은 식당을 추천해 주세요.
+O025,other,en,How's the weather today?,오늘 날씨는 어때?
+O025,other,ru,Какая сегодня погода?,오늘 날씨는 어때요?
+O026,other,en,Where can I study Korean?,한국어를 어디서 공부할 수 있나요?
+O026,other,vi,Học tiếng Hàn ở đâu được?,한국어는 어디서 배울 수 있나요?
+O027,other,en,How do I book a hospital appointment?,병원 예약은 어떻게 하나요?
+O027,other,zh,医院怎么预约？,병원에서 예약을 잡으려면 어떻게 해야 하나요?
+O027,other,ru,Как записаться на приём в больницу?,병원에서 예약을 잡는 방법은?
+O028,other,en,Do foreigners also have to do year-end tax settlement?,외국인도 연말 세금 결제를 해야 하나요?
+O028,other,vi,Người nước ngoài có phải quyết toán thuế cuối năm không?,외국인은 연말에 세금 신고를 완료해야 하나요?
+O028,other,zh,外国人也要做年末结算吗？,외국인도 연말 결산을 해야 하나요?
+O028,other,ru,Иностранцам тоже нужно делать годовой перерасчёт налогов?,외국인도 매년 세금 재계산을 받아야 하나요?
+O029,other,en,When can I receive my severance pay?,퇴직금은 언제 받을 수 있나요?
+O029,other,vi,Khi nào thì được nhận tiền trợ cấp thôi việc?,퇴직금은 언제 지급받을 수 있나요?
+O029,other,zh,退职金什么时候能拿到？,퇴직 수당은 언제 받을 수 있나요?
+O030,other,en,How do I claim my departure guarantee insurance?,출국 보장 보험은 어떻게 청구하나요?
+O030,other,vi,Nhận bảo hiểm mãn hạn xuất cảnh như thế nào?,만료된 퇴거 보험을 어떻게 받나요?
+O030,other,zh,出国满期保险怎么领取？,해외로 나가기 위해 성숙 보험을 청구하는 방법은?
+O030,other,ru,Как получить выплату по страховке при выезде на родину?,귀국 시 보험금을 어떻게 받을 수 있나요?
+O031,other,en,I want to change my workplace under the Employment Permit System.,저는 고용 허가 제도를 통해 제 직장을 바꾸고 싶습니다.
+O031,other,vi,Mình muốn đổi nơi làm việc theo chương trình EPS.,EPS 프로그램을 통해 직장을 바꾸고 싶습니다.
+O031,other,zh,我想在雇佣许可制下更换工作单位。,고용 허가 제도를 통해 고용주를 바꾸고 싶습니다.
+O031,other,ru,Хочу сменить место работы по системе разрешений на работу (EPS).,저는 취업 허가 제도(EPS)를 통해 직장을 바꾸고 싶습니다.
+O032,other,en,Can I exchange my license for a Korean driver's license?,면허증을 한국 운전면허증으로 교환할 수 있나요?
+O032,other,vi,Có đổi bằng lái sang bằng lái Hàn Quốc được không?,운전면허증을 한국 면허증으로 교환할 수 있나요?
+O033,other,en,How do I send a package?,소포를 어떻게 보내나요?
+O033,other,vi,Gửi bưu kiện thế nào vậy?,소포는 어떻게 보내나요?
+O033,other,zh,怎么寄快递？,택배를 어떻게 보내나요?
+O034,other,en,Can I get my national pension back when I leave Korea?,한국을 떠날 때 국민연금을 다시 받을 수 있나요?
+O034,other,vi,Khi về nước có được nhận lại tiền lương hưu quốc dân không?,귀국 시 국가연금을 다시 받을 수 있나요?
+O034,other,zh,出境时能退还国民年金吗？,국민연금은 출국할 때 환급받을 수 있나요?
+O034,other,ru,Можно вернуть взносы в национальную пенсию при отъезде из Кореи?,한국을 떠날 때 국민연금에 대한 기여금을 환급받을 수 있나요?
+O035,other,en,How can I improve my credit score?,신용 점수를 어떻게 개선할 수 있을까요?
+O035,other,vi,Làm sao để tăng điểm tín dụng?,신용 점수를 어떻게 높일 수 있을까요?
+O035,other,ru,Как повысить кредитный рейтинг?,신용 등급을 어떻게 개선할 수 있을까요?
+O036,other,en,I want to sign up for KakaoPay.,KakaoPay에 가입하고 싶어요.
+O036,other,vi,Mình muốn đăng ký KakaoPay.,KakaoPay에 등록하고 싶습니다.
+O037,other,en,Hello!,안녕하세요!
+O038,other,en,Thanks a lot!,정말 감사합니다!
+O038,other,zh,谢谢！,감사합니다!
+A001,account,ko,외국인등록증 없이 통장 만들 수 있나요?,외국인등록증 없이 통장 만들 수 있나요?
+A002,account,ko,여권만 가지고 은행 계좌 개설이 가능한가요?,여권만 가지고 은행 계좌 개설이 가능한가요?
+A003,account,ko,외국인이 계좌 만들 때 필요한 서류가 뭐예요?,외국인이 계좌 만들 때 필요한 서류가 뭐예요?
+A004,account,ko,한국 온 지 일주일 됐는데 통장 만들 수 있어요?,한국 온 지 일주일 됐는데 통장 만들 수 있어요?
+A005,account,ko,유학생인데 계좌 만들 때 재학증명서도 필요한가요?,유학생인데 계좌 만들 때 재학증명서도 필요한가요?
+A006,account,ko,회사에서 월급 받으려면 어떤 계좌를 만들어야 하나요?,회사에서 월급 받으려면 어떤 계좌를 만들어야 하나요?
+A007,account,ko,은행 앱에서 비대면으로 계좌 개설할 수 있나요?,은행 앱에서 비대면으로 계좌 개설할 수 있나요?
+A008,account,ko,외국인도 모바일 뱅킹 앱 가입할 수 있어요?,외국인도 모바일 뱅킹 앱 가입할 수 있어요?
+A009,account,ko,체크카드는 계좌 만들 때 같이 발급되나요?,체크카드는 계좌 만들 때 같이 발급되나요?
+A010,account,ko,체크카드 발급하는 데 며칠 걸려요?,체크카드 발급하는 데 며칠 걸려요?
+A011,account,ko,카드 만들 수 있어요?,카드 만들 수 있어요?
+A012,account,ko,인터넷뱅킹 가입하려면 은행에 직접 가야 하나요?,인터넷뱅킹 가입하려면 은행에 직접 가야 하나요?
+A013,account,ko,제 계좌가 한도제한계좌라고 나오는데 무슨 뜻이에요?,제 계좌가 한도제한계좌라고 나오는데 무슨 뜻이에요?
+A014,account,ko,한도제한계좌 해제하려면 뭐가 필요해요?,한도제한계좌 해제하려면 뭐가 필요해요?
+A015,account,ko,외국인등록증 기간이 만료되면 계좌가 정지되나요?,외국인등록증 기간이 만료되면 계좌가 정지되나요?
+A016,account,ko,영어 되는 직원이 있는 지점에서 계좌 만들 수 있나요?,영어 되는 직원이 있는 지점에서 계좌 만들 수 있나요?
+A017,account,ko,한국 휴대폰 번호가 없어도 계좌 개설이 되나요?,한국 휴대폰 번호가 없어도 계좌 개설이 되나요?
+A018,account,ko,계좌 개설할 때 주소 증명이 필요한가요?,계좌 개설할 때 주소 증명이 필요한가요?
+A019,account,ko,통장 비밀번호를 잊어버렸어요 어떻게 해요?,통장 비밀번호를 잊어버렸어요 어떻게 해요?
+A020,account,ko,OTP는 어디서 발급받아요?,OTP는 어디서 발급받아요?
+A021,account,ko,한국 떠나기 전에 계좌 해지해야 하나요?,한국 떠나기 전에 계좌 해지해야 하나요?
+A022,account,ko,외국인 체크카드로 해외에서도 결제돼요?,외국인 체크카드로 해외에서도 결제돼요?
+A023,account,ko,계좌 개설 신청이 거절됐는데 이유가 뭘까요?,계좌 개설 신청이 거절됐는데 이유가 뭘까요?
+A024,account,ko,외국인도 계좌를 두 개 만들 수 있나요?,외국인도 계좌를 두 개 만들 수 있나요?
+A025,account,ko,계좌 만들 때 수수료 있어요?,계좌 만들 때 수수료 있어요?
+A026,account,ko,E-9 비자로도 통장 개설 가능한가요?,E-9 비자로도 통장 개설 가능한가요?
+A027,account,ko,교통카드 기능 있는 체크카드로 만들 수 있나요?,교통카드 기능 있는 체크카드로 만들 수 있나요?
+A028,account,ko,ATM에서 체크카드로 돈 찾을 때 수수료 있어요?,ATM에서 체크카드로 돈 찾을 때 수수료 있어요?
+A029,account,ko,인터넷뱅킹 인증서 발급하는 방법 알려주세요,인터넷뱅킹 인증서 발급하는 방법 알려주세요
+A030,account,ko,은행 앱 본인인증이 계속 실패해요,은행 앱 본인인증이 계속 실패해요
+A031,account,ko,아이 이름으로 계좌 만들 수 있나요?,아이 이름으로 계좌 만들 수 있나요?
+A032,account,ko,거소신고증으로 계좌 개설 가능해요?,거소신고증으로 계좌 개설 가능해요?
+A033,account,ko,계좌 개설하러 가기 전에 예약할 수 있나요?,계좌 개설하러 가기 전에 예약할 수 있나요?
+A034,account,ko,통장 사본은 어떻게 뽑아요?,통장 사본은 어떻게 뽑아요?
+A035,account,ko,잔액 조회는 앱에서 어떻게 해요?,잔액 조회는 앱에서 어떻게 해요?
+S001,savings,ko,외국인도 적금 들 수 있어요?,외국인도 적금 들 수 있어요?
+S002,savings,ko,외국인 전용 적금 상품 있나요?,외국인 전용 적금 상품 있나요?
+S003,savings,ko,정기예금 금리 지금 얼마예요?,정기예금 금리 지금 얼마예요?
+S004,savings,ko,금리 얼마예요?,금리 얼마예요?
+S005,savings,ko,적금은 최소 얼마부터 넣을 수 있나요?,적금은 최소 얼마부터 넣을 수 있나요?
+S006,savings,ko,비자 만료일보다 만기가 길면 적금 가입이 안 되나요?,비자 만료일보다 만기가 길면 적금 가입이 안 되나요?
+S007,savings,ko,1년 적금을 중간에 깨면 이자 어떻게 돼요?,1년 적금을 중간에 깨면 이자 어떻게 돼요?
+S008,savings,ko,예금이랑 적금 차이가 뭐예요?,예금이랑 적금 차이가 뭐예요?
+S009,savings,ko,매달 10만원씩 넣을 수 있는 적금 추천해 주세요,매달 10만원씩 넣을 수 있는 적금 추천해 주세요
+S010,savings,ko,고향 가기 전에 적금 해지하면 손해인가요?,고향 가기 전에 적금 해지하면 손해인가요?
+S011,savings,ko,예금 이자에도 세금 붙나요?,예금 이자에도 세금 붙나요?
+S012,savings,ko,외국인 근로자 우대 금리 상품이 있나요?,외국인 근로자 우대 금리 상품이 있나요?
+S013,savings,ko,자유적금은 아무 때나 돈 넣어도 돼요?,자유적금은 아무 때나 돈 넣어도 돼요?
+S014,savings,ko,정기예금 만기되면 자동으로 연장되나요?,정기예금 만기되면 자동으로 연장되나요?
+S015,savings,ko,앱으로 적금 가입할 수 있어요?,앱으로 적금 가입할 수 있어요?
+S016,savings,ko,외국인도 예금자보호 받을 수 있나요?,외국인도 예금자보호 받을 수 있나요?
+S017,savings,ko,유학생도 정기예금 가입 가능한가요?,유학생도 정기예금 가입 가능한가요?
+S018,savings,ko,적금 만기일은 어떻게 확인해요?,적금 만기일은 어떻게 확인해요?
+S019,savings,ko,6개월짜리 짧은 적금도 있나요?,6개월짜리 짧은 적금도 있나요?
+S020,savings,ko,해외송금 실적이 있으면 적금 금리를 더 주나요?,해외송금 실적이 있으면 적금 금리를 더 주나요?
+S021,savings,ko,달러로 예금할 수 있나요?,달러로 예금할 수 있나요?
+S022,savings,ko,외화예금 이자는 얼마예요?,외화예금 이자는 얼마예요?
+S023,savings,ko,적금 이자는 언제 받아요?,적금 이자는 언제 받아요?
+S024,savings,ko,적금을 한 달 못 넣으면 어떻게 되나요?,적금을 한 달 못 넣으면 어떻게 되나요?
+S025,savings,ko,예금 가입할 때도 외국인등록증 필요해요?,예금 가입할 때도 외국인등록증 필요해요?
+S026,savings,ko,비과세 적금 외국인도 가입돼요?,비과세 적금 외국인도 가입돼요?
+S027,savings,ko,청년 적금 외국인도 신청할 수 있어요?,청년 적금 외국인도 신청할 수 있어요?
+S028,savings,ko,정기예금 최소 가입 금액이 얼마예요?,정기예금 최소 가입 금액이 얼마예요?
+S029,savings,ko,적금 자동이체 설정하는 방법 알려주세요,적금 자동이체 설정하는 방법 알려주세요
+S030,savings,ko,예금 중도해지하면 수수료 있어요?,예금 중도해지하면 수수료 있어요?
+S031,savings,ko,만기된 적금 돈은 어디로 들어가요?,만기된 적금 돈은 어디로 들어가요?
+S032,savings,ko,이자 높은 예금 상품 비교해 주세요,이자 높은 예금 상품 비교해 주세요
+S033,savings,ko,출국해도 적금을 계속 유지할 수 있나요?,출국해도 적금을 계속 유지할 수 있나요?
+S034,savings,ko,1000만원 1년 예금하면 이자 얼마 받아요?,1000만원 1년 예금하면 이자 얼마 받아요?
+S035,savings,ko,적금 통장을 따로 만들어야 해요?,적금 통장을 따로 만들어야 해요?
+R001,remittance,ko,베트남으로 돈 보낼 때 수수료 얼마예요?,베트남으로 돈 보낼 때 수수료 얼마예요?
+R002,remittance,ko,해외송금 한도가 얼마예요?,해외송금 한도가 얼마예요?
+R003,remittance,ko,중국으로 송금하면 며칠 걸려요?,중국으로 송금하면 며칠 걸려요?
+R004,remittance,ko,앱으로 해외송금 할 수 있나요?,앱으로 해외송금 할 수 있나요?
+R005,remittance,ko,월급을 고향으로 보내는 가장 싼 방법이 뭐예요?,월급을 고향으로 보내는 가장 싼 방법이 뭐예요?
+R006,remittance,ko,해외송금 할 때 필요한 정보가 뭐예요?,해외송금 할 때 필요한 정보가 뭐예요?
+R007,remittance,ko,SWIFT 코드가 뭐예요?,SWIFT 코드가 뭐예요?
+R008,remittance,ko,받는 사람 계좌번호를 잘못 적었어요 어떻게 해요?,받는 사람 계좌번호를 잘못 적었어요 어떻게 해요?
+R009,remittance,ko,1년에 5만 달러 넘게 보내도 되나요?,1년에 5만 달러 넘게 보내도 되나요?
+R010,remittance,ko,필리핀 가족한테 매달 자동으로 송금할 수 있어요?,필리핀 가족한테 매달 자동으로 송금할 수 있어요?
+R011,remittance,ko,해외에서 저한테 돈을 보내면 어떻게 받아요?,해외에서 저한테 돈을 보내면 어떻게 받아요?
+R012,remittance,ko,해외에서 들어온 돈 찾을 때 수수료 있어요?,해외에서 들어온 돈 찾을 때 수수료 있어요?
+R013,remittance,ko,환전은 어디서 하는 게 제일 싸요?,환전은 어디서 하는 게 제일 싸요?
+R014,remittance,ko,오늘 달러 환율 얼마예요?,오늘 달러 환율 얼마예요?
+R015,remittance,ko,원화를 베트남 동으로 바꿀 수 있어요?,원화를 베트남 동으로 바꿀 수 있어요?
+R016,remittance,ko,공항 환전이 은행보다 비싼가요?,공항 환전이 은행보다 비싼가요?
+R017,remittance,ko,송금 보냈는데 아직 도착 안 했어요,송금 보냈는데 아직 도착 안 했어요
+R018,remittance,ko,해외송금 취소할 수 있나요?,해외송금 취소할 수 있나요?
+R019,remittance,ko,해외송금 영수증은 어떻게 받아요?,해외송금 영수증은 어떻게 받아요?
+R020,remittance,ko,송금할 때 외국인등록증 필요해요?,송금할 때 외국인등록증 필요해요?
+R021,remittance,ko,네팔로 보내는 것도 되나요?,네팔로 보내는 것도 되나요?
+R022,remittance,ko,해외에서 송금 받으려면 제 계좌 정보를 뭐라고 알려줘야 해요?,해외에서 송금 받으려면 제 계좌 정보를 뭐라고 알려줘야 해요?
+R023,remittance,ko,송금 수수료 할인받는 방법 있어요?,송금 수수료 할인받는 방법 있어요?
+R024,remittance,ko,은행 말고 송금 앱 써도 안전해요?,은행 말고 송금 앱 써도 안전해요?
+R025,remittance,ko,우즈베키스탄 송금은 은행 창구에 가야 해요?,우즈베키스탄 송금은 은행 창구에 가야 해요?
+R026,remittance,ko,소액 해외송금도 가능해요?,소액 해외송금도 가능해요?
+R027,remittance,ko,송금할 때 환율은 언제 기준으로 적용돼요?,송금할 때 환율은 언제 기준으로 적용돼요?
+R028,remittance,ko,해외 계좌로 보내려면 받는 사람 주소도 필요해요?,해외 계좌로 보내려면 받는 사람 주소도 필요해요?
+R029,remittance,ko,해외송금 거래 은행을 지정해야 하나요?,해외송금 거래 은행을 지정해야 하나요?
+R030,remittance,ko,주말에도 해외송금 돼요?,주말에도 해외송금 돼요?
+R031,remittance,ko,보낸 돈을 상대방 나라 돈으로 받게 할 수 있어요?,보낸 돈을 상대방 나라 돈으로 받게 할 수 있어요?
+R032,remittance,ko,남은 원화를 출국할 때 달러로 바꿀 수 있나요?,남은 원화를 출국할 때 달러로 바꿀 수 있나요?
+R033,remittance,ko,중계은행 수수료가 뭐예요?,중계은행 수수료가 뭐예요?
+R034,remittance,ko,해외로 보낸 돈이 반환되면 어떻게 돼요?,해외로 보낸 돈이 반환되면 어떻게 돼요?
+R035,remittance,ko,태국 바트로 환전 가능한 지점 있어요?,태국 바트로 환전 가능한 지점 있어요?
+O001,other,ko,대출 받을 수 있어요?,대출 받을 수 있어요?
+O002,other,ko,외국인도 신용대출 가능한가요?,외국인도 신용대출 가능한가요?
+O003,other,ko,대출 금리 얼마예요?,대출 금리 얼마예요?
+O004,other,ko,전세자금대출 외국인도 받을 수 있나요?,전세자금대출 외국인도 받을 수 있나요?
+O005,other,ko,적금 담보로 대출 받을 수 있어요?,적금 담보로 대출 받을 수 있어요?
+O006,other,ko,신용카드 발급 받을 수 있나요?,신용카드 발급 받을 수 있나요?
+O007,other,ko,외국인 신용카드 한도는 얼마예요?,외국인 신용카드 한도는 얼마예요?
+O008,other,ko,신용카드 연체하면 비자에 문제 생기나요?,신용카드 연체하면 비자에 문제 생기나요?
+O009,other,ko,외국인도 건강보험 가입해야 해요?,외국인도 건강보험 가입해야 해요?
+O010,other,ko,실손보험 외국인도 들 수 있어요?,실손보험 외국인도 들 수 있어요?
+O011,other,ko,자동차 보험은 어디서 들어요?,자동차 보험은 어디서 들어요?
+O012,other,ko,외국인이 한국 주식 살 수 있어요?,외국인이 한국 주식 살 수 있어요?
+O013,other,ko,펀드 가입하고 싶어요,펀드 가입하고 싶어요
+O014,other,ko,비트코인 사도 돼요?,비트코인 사도 돼요?
+O015,other,ko,비자 연장 어떻게 해요?,비자 연장 어떻게 해요?
+O016,other,ko,체류기간 연장할 때 잔고증명이 필요해요?,체류기간 연장할 때 잔고증명이 필요해요?
+O017,other,ko,외국인등록증 재발급은 어디서 해요?,외국인등록증 재발급은 어디서 해요?
+O018,other,ko,E-7 비자로 바꾸려면 뭐가 필요해요?,E-7 비자로 바꾸려면 뭐가 필요해요?
+O019,other,ko,외국인 휴대폰 개통하려면 뭐 필요해요?,외국인 휴대폰 개통하려면 뭐 필요해요?
+O020,other,ko,선불 유심은 어디서 사요?,선불 유심은 어디서 사요?
+O021,other,ko,월세 집 구할 때 보증금은 보통 얼마예요?,월세 집 구할 때 보증금은 보통 얼마예요?
+O022,other,ko,전세 사기 안 당하려면 어떻게 해야 해요?,전세 사기 안 당하려면 어떻게 해야 해요?
+O023,other,ko,부동산 계약할 때 통역 서비스 있어요?,부동산 계약할 때 통역 서비스 있어요?
+O024,other,ko,근처 맛집 추천해 주세요,근처 맛집 추천해 주세요
+O025,other,ko,오늘 날씨 어때요?,오늘 날씨 어때요?
+O026,other,ko,한국어 공부는 어디서 해요?,한국어 공부는 어디서 해요?
+O027,other,ko,병원 예약은 어떻게 해요?,병원 예약은 어떻게 해요?
+O028,other,ko,연말정산 외국인도 해야 하나요?,연말정산 외국인도 해야 하나요?
+O029,other,ko,퇴직금은 언제 받을 수 있어요?,퇴직금은 언제 받을 수 있어요?
+O030,other,ko,출국만기보험은 어떻게 받아요?,출국만기보험은 어떻게 받아요?
+O031,other,ko,고용허가제 사업장 변경하고 싶어요,고용허가제 사업장 변경하고 싶어요
+O032,other,ko,운전면허를 한국 면허로 바꿀 수 있나요?,운전면허를 한국 면허로 바꿀 수 있나요?
+O033,other,ko,택배 보내는 방법 알려주세요,택배 보내는 방법 알려주세요
+O034,other,ko,출국할 때 국민연금 돌려받을 수 있나요?,출국할 때 국민연금 돌려받을 수 있나요?
+O035,other,ko,신용점수 올리는 방법 알려주세요,신용점수 올리는 방법 알려주세요
+O036,other,ko,카카오페이 가입하고 싶어요,카카오페이 가입하고 싶어요
+O037,other,ko,안녕하세요,안녕하세요
+O038,other,ko,고마워요,고마워요
