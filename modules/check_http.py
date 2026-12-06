@@ -29,7 +29,9 @@ def main():
             parser.error("--in-process-demo requires --mode demo")
         from app import create_app
         with TemporaryDirectory() as folder:
-            client = create_app({"MODE": "demo", "DB_PATH": str(Path(folder) / "test.db")}).test_client()
+            client = create_app({"MODE": "demo", "SERVICE_VERSION": "A", "SECRET_KEY": "demo-check-only",
+                                 "ADMIN_TOKEN": None, "CONTENT_PATH": None,
+                                 "DB_PATH": str(Path(folder) / "test.db")}, load_env=False).test_client()
             def local_call(path, body=None):
                 response = client.get(path) if body is None else client.post(path, json=body)
                 if response.status_code != 200:
@@ -48,6 +50,8 @@ def verify(args, call):
         ("ko", "계좌 개설에 필요한 서류는 무엇인가요?", {"account"}),
         ("en", "Which documents do I need for account opening?", {"account"}),
         ("zh-Hans", "开户需要哪些材料？", {"account"}),
+        ("vi", "Tôi cần giấy tờ gì để mở tài khoản?", {"account"}),
+        ("ru", "Какие документы нужны, чтобы открыть счёт?", {"account"}),
         ("ko", "계좌 개설과 해외 송금에 필요한 서류는?", {"account", "remittance"}),
         ("ko", "비자 연장 방법은?", set()),
     ]

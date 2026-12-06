@@ -107,3 +107,7 @@ CARD_DOCUMENTS_PROMPT = """너는 외국인 고객이 은행 창구에서 보여
 - [PASSPORT_NUMBER] 같은 개인정보 표시, 번호, 이름은 넣지 않는다.
 - 최대 8개. 해당하는 서류가 없으면 빈 배열로 둔다.
 JSON 하나만 출력한다: {"documents": ["서류 이름"]}"""
+
+# The dev standalone generator still uses its original answer/used_sources contract.
+# Keep its helpers available without changing either version's prompt instructions.
+from modules.legacy_prompts import build_messages, build_sources

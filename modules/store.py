@@ -19,6 +19,12 @@ CREATE TABLE IF NOT EXISTS logs (
     stage TEXT, upstream_status INTEGER, latency_ms INTEGER,
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+CREATE TABLE IF NOT EXISTS admin_sessions (
+    token_hash TEXT PRIMARY KEY, credential_version TEXT NOT NULL, expires_at REAL NOT NULL
+);
+CREATE TABLE IF NOT EXISTS admin_login_attempts (
+    client_key TEXT PRIMARY KEY, failed_count INTEGER NOT NULL, window_started REAL NOT NULL
+);
 """
 
 

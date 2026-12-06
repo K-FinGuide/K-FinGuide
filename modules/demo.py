@@ -1,5 +1,7 @@
 import re
 
+from modules.languages import SUPPORTED_LANGUAGES
+
 
 # Fixture text for integration checks. It carries no real banking terms or fees.
 FIXTURES = {
@@ -16,6 +18,44 @@ FIXTURES = {
                     "This demo document lists remittance checklist item C.",
                     "此演示文件列出了汇款清单项目 C。")),
 }
+
+# Additional synthetic fixtures; these do not translate real banking information.
+DEMO_TERMS = {
+    "vi": {"account": ("tài khoản",), "savings": ("tiết kiệm", "tiền gửi"),
+           "remittance": ("chuyển tiền",)},
+    "ru": {"account": ("счёт", "счет"), "savings": ("вклад", "сбережен"),
+           "remittance": ("перевод",)},
+}
+DEMO_PURPOSES = {
+    "vi": {"account": "mở tài khoản", "savings": "tiết kiệm", "remittance": "chuyển tiền quốc tế"},
+    "ru": {"account": "открытие счёта", "savings": "вклады", "remittance": "международный перевод"},
+}
+DEMO_ANSWERS = {
+    "vi": {
+        "account": "Tài liệu minh họa này liệt kê mục A trong danh sách mở tài khoản.",
+        "savings": "Tài liệu minh họa này liệt kê mục B trong danh sách tiết kiệm.",
+        "remittance": "Tài liệu minh họa này liệt kê mục C trong danh sách chuyển tiền quốc tế.",
+    },
+    "ru": {
+        "account": "В этом демонстрационном документе указан пункт A списка для открытия счёта.",
+        "savings": "В этом демонстрационном документе указан пункт B списка для вкладов.",
+        "remittance": "В этом демонстрационном документе указан пункт C списка для международного перевода.",
+    },
+}
+
+
+def answer_text(document_id, language):
+    if language in DEMO_ANSWERS:
+        return DEMO_ANSWERS[language][document_id]
+    index = {"ko": 0, "en": 1, "zh-Hans": 2}.get(language, 1)
+    return FIXTURES[document_id][3][index]
+
+
+def purpose_text(document_id, language):
+    if language in DEMO_PURPOSES:
+        return DEMO_PURPOSES[language][document_id]
+    index = {"ko": 0, "en": 1, "zh-Hans": 2}.get(language, 1)
+    return FIXTURES[document_id][index]
 
 
 def match(text, words):
@@ -36,13 +76,19 @@ class Demo:
         rows = []
         for text in texts:
             language = source or ("ko" if re.search("[가-힣]", text) else
-                                  "zh-Hans" if re.search("[一-龥]", text) else "en")
-            if target == "ko" and language != "ko":
-                lexicon = [(ko, en, zh) for ko, en, zh, _ in FIXTURES.values()]
-                labels = [ko for ko, en, zh in lexicon if match(text, en + " " + zh)]
-                if match(text, "visa 签证"):
-                    labels.append("비자")
-                text = " ".join(labels) or f"미확인 {text}"
+                                  "zh-Hans" if re.search("[一-龥]", text) else
+                                  "ru" if re.search("[А-Яа-яЁё]", text) else
+                                  "vi" if re.search("[ăâđêôơưẠ-ỹ]", text, re.I) else "en")
+            if language != target and target in SUPPORTED_LANGUAGES:
+                labels = []
+                for label, (ko, en, zh, _) in FIXTURES.items():
+                    terms = DEMO_TERMS.get(language, {}).get(label, ())
+                    if match(text, ko + " " + en + " " + zh) or any(term in text.lower() for term in terms):
+                        labels.append(label)
+                translated = [purpose_text(label, target) for label in labels]
+                if target == "ko" and (match(text, "visa 签证") or "thị thực" in text.lower() or "виз" in text.lower()):
+                    translated.append("비자")
+                text = " ".join(translated) or (f"미확인 {text}" if target == "ko" else text)
             rows.append((text, language))
         return rows
 
@@ -56,22 +102,21 @@ class Demo:
     def generate(self, question, language, documents):
         if "비자" in question and classify(question)[0]["label"] not in FIXTURES:
             return {"status": "out_of_scope", "claims": []}
-        index = {"ko": 0, "en": 1, "zh-Hans": 2}.get(language, 1)
         return {"status": "answered", "claims": [
-            {"text": FIXTURES[item["id"]][3][index], "source_ids": [item["id"]]} for item in documents
+            {"text": answer_text(item["id"], language), "source_ids": [item["id"]]} for item in documents
         ]}
 
     def grounded(self, claims, documents, language):
-        return all(item["text"] in FIXTURES[item["source_ids"][0]][3] for item in claims)
+        return all(any(item["text"] == answer_text(item["source_ids"][0], language)
+                       for language in SUPPORTED_LANGUAGES) for item in claims)
 
     def card(self, turns, language):
-        index = {"ko": 0, "en": 1, "zh-Hans": 2}.get(language, 1)
         labels = list(dict.fromkeys(source["category"] for turn in turns for source in turn["sources"]))
         questions = [turn["question"] for turn in turns]
         korean = [item for item, _ in self.translate(questions, "ko")]
         card = {"ko": {"purpose": [FIXTURES[label][0] for label in labels],
                        "documents": [], "questions": korean}}
         if language != "ko":
-            card[language] = {"purpose": [FIXTURES[label][index] for label in labels],
-                              "documents": [], "questions": questions}
+            card[language] = {"purpose": [purpose_text(label, language) for label in labels],
+                              "documents": [], "questions": [item for item, _ in self.translate(questions, language)]}
         return card

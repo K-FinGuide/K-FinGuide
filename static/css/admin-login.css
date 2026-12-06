@@ -1,0 +1,7 @@
+.login-card { width: min(440px, calc(100% - 32px)); margin: 10vh auto; padding: 32px; border: 1px solid #dce5df; border-radius: 20px; background: #fff; }
+.login-card h1 { margin-top: 24px; }
+.login-card p { line-height: 1.7; }
+.login-card form { display: grid; gap: 12px; margin: 24px 0; }
+.login-card input { width: 100%; box-sizing: border-box; border: 1px solid #aebfb5; border-radius: 8px; padding: 12px; font: inherit; }
+.login-card .primary-button { margin-top: 8px; }
+.login-message { color: #9c2929; }

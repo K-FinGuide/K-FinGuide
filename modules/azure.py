@@ -1,6 +1,7 @@
 import json
 import os
 import re
+from http.client import HTTPException as HTTPTransportError
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -10,7 +11,7 @@ from modules.prompts import CARD_DOCUMENTS_PROMPT, GENERATE_SYSTEM_PROMPT
 
 
 SEARCH_API = "2024-07-01"
-FIELDS = "id,document_id,title,url,collected_at,category,bank,content"
+FIELDS = "id,source_id,title,source_url,collected_at,category,bank,content"
 
 
 ALIASES = {
@@ -38,21 +39,24 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def request_json(service, url, headers, data=None, method=None):
-    if urlsplit(url).scheme != "https":
-        raise ServiceError(service)
-    request = Request(
-        url,
-        data=None if data is None else json.dumps(data, ensure_ascii=False).encode("utf-8"),
-        headers={"Content-Type": "application/json", **headers},
-        method=method,
-    )
     try:
+        address = urlsplit(url)
+        if address.scheme != "https" or not address.hostname:
+            raise ServiceError(service)
+        # Accessing port also validates malformed/non-numeric port settings.
+        address.port
+        request = Request(
+            url,
+            data=None if data is None else json.dumps(data, ensure_ascii=False).encode("utf-8"),
+            headers={"Content-Type": "application/json", **headers},
+            method=method,
+        )
         with build_opener(NoRedirect()).open(request, timeout=15) as response:
             return json.load(response)
     except HTTPError as exc:
         exc.close()
         raise ServiceError(service, exc.code) from None
-    except (URLError, TimeoutError, OSError, ValueError):
+    except (URLError, TimeoutError, OSError, ValueError, HTTPTransportError):
         raise ServiceError(service) from None
 
 
@@ -121,7 +125,10 @@ class Azure:
                             {"api-key": self.config["AZURE_SEARCH_KEY"]}, body)
         if not isinstance(data, dict) or not isinstance(data.get("value"), list):
             raise ServiceError("search")
-        return data["value"]
+        # Keep the backend/API document format while querying the team's existing index.
+        # Citation ids still refer to the chunk's id, not the source document's source_id.
+        return [{**row, "document_id": row.get("source_id"), "url": row.get("source_url")}
+                for row in data["value"] if isinstance(row, dict)]
 
     def generate(self, question, language, documents):
         system = GENERATE_SYSTEM_PROMPT

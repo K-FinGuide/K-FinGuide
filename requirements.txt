@@ -6,3 +6,7 @@ click>=8.1,<9
 pypdf>=5,<7
 # Server used by the README's python -m waitress command.
 waitress>=3,<4
+# Existing dev generator and RAG tools (not executed by the demo test suite).
+openai>=1.54,<3
+azure-core>=1.30,<2
+azure-search-documents>=11.6,<12

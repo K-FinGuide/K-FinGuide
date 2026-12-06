@@ -10,24 +10,30 @@ from time import monotonic
 from uuid import uuid4
 
 from dotenv import load_dotenv
-from flask import Flask, jsonify, request, session
+from flask import Flask, jsonify, redirect, render_template, request, session, url_for
 from werkzeug.exceptions import HTTPException
 
 from modules import demo
+from modules.admin_auth import AdminAuth
 from modules.azure import Azure, ServiceError
+from modules.languages import SUPPORTED_LANGUAGES, localize_error
 from modules.masking import mask, strip_masks
-from modules.pipeline import MESSAGES, Pipeline
+from modules.pipeline import Pipeline
 from modules.store import connect, initialize
 
 
-def create_app(config=None, services=None, classifier=None):
-    load_dotenv()
+def create_app(config=None, services=None, classifier=None, *, load_env=True):
+    if load_env:
+        load_dotenv(Path(__file__).resolve().with_name(".env"))
     app = Flask(__name__)
     app.config.update(
         MODE=os.getenv("KFG_MODE", "demo"),
         SERVICE_VERSION=os.getenv("SERVICE_VERSION") or "A",
         SECRET_KEY=os.getenv("KFG_SECRET_KEY") or None,
         ADMIN_TOKEN=os.getenv("KFG_ADMIN_TOKEN") or None,
+        ADMIN_USERNAME=os.getenv("KFG_ADMIN_USERNAME") or "admin",
+        ADMIN_PASSWORD_HASH=os.getenv("KFG_ADMIN_PASSWORD_HASH") or None,
+        ADMIN_SESSION_SECONDS=os.getenv("KFG_ADMIN_SESSION_SECONDS") or "1800",
         DB_PATH=os.getenv("KFG_DB_PATH") or str(Path(app.instance_path) / "kfg.sqlite3"),
         CONTENT_PATH=os.getenv("KFG_CONTENT_PATH") or None,
         MAX_CONTENT_LENGTH=16 * 1024,
@@ -46,19 +52,28 @@ def create_app(config=None, services=None, classifier=None):
     if mode == "azure" and app.config["ADMIN_TOKEN"] and len(app.config["ADMIN_TOKEN"]) < 32:
         raise RuntimeError("KFG_ADMIN_TOKEN must have at least 32 characters in Azure mode")
     app.secret_key = app.secret_key or token_hex(32)
-    initialize(app.config["DB_PATH"])
-
+    admin_auth = AdminAuth(app)
     if services is None:
         services = demo.Demo() if mode == "demo" else Azure()
     if classifier is None:
         module = os.getenv("KFG_CLASSIFIER_MODULE")
-        classifier = demo.classify if mode == "demo" else (
-            importlib.import_module(module).classify if module else None
-        )
+        if mode == "demo":
+            classifier = demo.classify
+        elif module:
+            try:
+                classifier = getattr(importlib.import_module(module), "classify")
+            except (ImportError, AttributeError):
+                raise RuntimeError("KFG_CLASSIFIER_MODULE must import successfully and expose classify(question_ko)") from None
+            if not callable(classifier):
+                raise RuntimeError("KFG_CLASSIFIER_MODULE must expose a callable classify(question_ko)")
+    if classifier is not None and not callable(classifier):
+        raise RuntimeError("classifier must be a callable classify(question_ko)")
     pipeline = Pipeline(services, classifier)
 
     from modules.indexing import register_index_command
     register_index_command(app)
+    initialize(app.config["DB_PATH"])
+    admin_auth.register()
 
     @app.after_request
     def prevent_caching(response):
@@ -78,10 +93,19 @@ def create_app(config=None, services=None, classifier=None):
     def health():
         return jsonify(status="ok", mode=mode, version_b_available=classifier is not None)
 
+    @app.get("/")
+    def index():
+        return render_template("index.html")
+
+    @app.get("/admin")
+    def admin_page():
+        if not admin_auth.authenticated():
+            return redirect(url_for("admin_login"))
+        return render_template("admin.html", admin_csrf=admin_auth.csrf_token())
+
     @app.get("/api/languages")
     def languages():
-        supported = ["ko", "en", "zh-Hans"] if mode == "demo" else list(MESSAGES)
-        return jsonify(languages=supported, auto_detect=True)
+        return jsonify(languages=list(SUPPORTED_LANGUAGES), auto_detect=True)
 
     @app.post("/api/chat")
     def chat():
@@ -92,8 +116,7 @@ def create_app(config=None, services=None, classifier=None):
         if not isinstance(raw, str) or not 1 <= len(raw.strip()) <= 1000:
             return error("invalid_question", "질문은 1~1000자로 입력해 주세요.", 400)
         language = body.get("language")
-        supported = ("ko", "en", "zh-Hans") if mode == "demo" else MESSAGES
-        if language is not None and (not isinstance(language, str) or language not in supported):
+        if language is not None and (not isinstance(language, str) or language not in SUPPORTED_LANGUAGES):
             return error("invalid_language", "지원하는 언어 코드를 입력해 주세요.", 400)
         version = body.get("version", app.config["SERVICE_VERSION"])
         if version not in ("A", "B"):
@@ -167,9 +190,15 @@ def create_app(config=None, services=None, classifier=None):
         def authorized(*args, **kwargs):
             token = app.config["ADMIN_TOKEN"]
             auth = request.headers.get("Authorization", "").encode("utf-8")
-            if not token or not hmac.compare_digest(auth, ("Bearer " + token).encode("utf-8")):
-                return error("admin_required", "관리자 인증이 필요합니다.", 401)
-            return view(*args, **kwargs)
+            if auth:
+                if token and hmac.compare_digest(auth, ("Bearer " + token).encode("utf-8")):
+                    return view(*args, **kwargs)
+            elif admin_auth.authenticated():
+                if request.method not in ("GET", "HEAD", "OPTIONS") and not admin_auth.valid_csrf(
+                        request.headers.get("X-CSRF-Token")):
+                    return error("csrf_failed", "요청을 처리할 수 없습니다.", 403)
+                return view(*args, **kwargs)
+            return error("admin_required", "관리자 인증이 필요합니다.", 401)
         return authorized
 
     @app.get("/api/admin/logs")
@@ -226,6 +255,16 @@ def json_object():
 
 
 def error(code, message, status, request_id=None):
+    # Localize an explicitly selected supported language. Preserve the existing
+    # Korean fallback when no valid selection is available (including HTTP errors).
+    try:
+        body = json_object()
+    except HTTPException:
+        body = None
+    language = body.get("language") if body else None
+    if language is None and request.endpoint == "content":
+        language = request.args.get("language")
+    message = localize_error(message, language)
     payload = {"error": {"code": code, "message": message}}
     if request_id:
         payload["request_id"] = request_id

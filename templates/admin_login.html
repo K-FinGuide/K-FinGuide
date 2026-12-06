@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K-FinGuide | 관리자 로그인</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin-login.css') }}">
+</head>
+<body class="admin-page">
+  <main class="login-card">
+    <a class="brand" href="/">K-FinGuide</a>
+    <h1>관리자 로그인</h1>
+    <p>운영자 계정으로 로그인해 신고와 처리 내역을 확인하세요.</p>
+    {% if message %}<p role="alert" class="login-message">{{ message }}</p>{% endif %}
+    {% if enabled %}
+    <form method="post" action="{{ url_for('admin_login') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label for="username">아이디</label>
+      <input id="username" name="username" autocomplete="username" maxlength="100" required>
+      <label for="password">비밀번호</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" maxlength="1024" required>
+      <button class="primary-button" type="submit">로그인</button>
+    </form>
+    {% endif %}
+    <a href="/">사용자 화면으로 돌아가기</a>
+  </main>
+</body>
+</html>
