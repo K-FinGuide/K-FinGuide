@@ -1,0 +1,132 @@
+text,label,seed_id,lang
+여권만으로도 계좌를 개설하기에 충분한가요?,account,A002,en
+여권만 있으면 계좌를 개설할 수 있나요?,account,A002,vi
+여권만 가지고 계좌를 개설할 수 있나요?,account,A002,zh
+여권으로만 계좌를 개설하는 것이 가능한가요?,account,A002,ru
+외국인도 모바일 뱅킹 앱에 가입할 수 있나요?,account,A008,en
+외국인은 휴대폰으로 모바일 뱅킹을 등록할 수 있나요?,account,A008,vi
+외국인도 모바일 뱅킹을 등록할 수 있나요?,account,A008,zh
+외국인이 모바일 뱅킹을 연결할 수 있나요?,account,A008,ru
+내 계정의 송금 한도를 제거하려면 무엇이 필요한가요?,account,A014,en
+계좌의 이체 한도를 제거하려면 무엇이 필요한가요?,account,A014,vi
+계좌 이전 한도를 해제하려면 어떤 재료가 필요한가요?,account,A014,zh
+계좌의 이체 제한을 해제하려면 무엇이 필요한가요?,account,A014,ru
+ARC가 만료되면 제 은행 계좌가 동결되나요?,account,A015,en
+거주 카드가 만료되면 계좌가 잠기나요?,account,A015,vi
+외국인의 등록 카드가 만료되면 제 계정이 동결되나요?,account,A015,zh
+외국인의 신분증이 만료되면 제 계정이 차단되나요?,account,A015,ru
+계좌를 개설하려면 주소 증명이 필요한가요?,account,A018,en
+계좌를 개설하려면 주소 확인서가 꼭 필요한가요?,account,A018,vi
+계좌를 개설할 때 주소 확인이 꼭 필요한가요?,account,A018,ru
+은행 업무용 OTP 기기는 어디서 구할 수 있나요?,account,A020,en
+은행 OTP는 어디서 받을 수 있나요?,account,A020,vi
+은행 OTP는 어디에서 신청할 수 있나요?,account,A020,zh
+은행의 OTP는 어디서 받을 수 있나요?,account,A020,ru
+제 계정 신청이 거절되었습니다. 왜 그럴까요?,account,A023,en
+"계좌가 거부됐는데, 그 이유가 뭘까요?",account,A023,vi
+제 계정 신청이 거절되었습니다. 그 이유가 무엇일까요?,account,A023,zh
+계좌 개설이 거부되었습니다. 그 이유가 무엇일까요?,account,A023,ru
+체크카드로 ATM에서 현금을 인출할 때 수수료가 있나요?,account,A028,en
+ATM에서 직불카드를 사용해 돈을 인출할 때 수수료가 있나요?,account,A028,vi
+직불카드로 ATM에서 돈을 인출할 때 수수료가 있나요?,account,A028,zh
+ATM에서 직불카드를 사용한 현금 인출 시 수수료가 있나요?,account,A028,ru
+할부 저축 계좌의 최소 월 금액은 얼마인가요?,savings,S005,en
+할부 저축의 최소 월별 금액은 얼마인가요?,savings,S005,vi
+소액 입금과 전액 인출의 최소 월 할부금은 얼마인가요?,savings,S005,zh
+저축 예금의 최소 월 납입금액은 얼마인가요?,savings,S005,ru
+예금에 대한 이자가 과세되나요?,savings,S011,en
+저축 이자는 과세 대상인가요?,savings,S011,vi
+예금 이자에 세금이 부과되나요?,savings,S011,zh
+외국인 노동자에게 우대금을 제공하는 저축 상품이 있나요?,savings,S012,en
+외국인 근로자를 위한 우대 이자 절감 상품이 있나요?,savings,S012,vi
+외국인 근로자를 위한 우대 금리 상품이 있나요?,savings,S012,zh
+외국인 노동자에게 우대 금리가 적용되는 예금이 있나요?,savings,S012,ru
+앱을 통해 저축 계좌를 신청할 수 있나요?,savings,S015,en
+앱을 통해 저축 장부를 여는 것이 가능한가요?,savings,S015,vi
+앱으로 저축 신청을 할 수 있나요?,savings,S015,zh
+앱으로 보증금을 열 수 있나요?,savings,S015,ru
+외국인 예금도 예금 보험으로 보호되나요?,savings,S016,en
+외국인 예금은 예금 보험에 포함되나요?,savings,S016,vi
+외국인의 예금도 예금 보험으로 보호되나요?,savings,S016,zh
+해외 예금도 보험에 가입되나요?,savings,S016,ru
+외화 예치금의 이자는 얼마인가요?,savings,S022,en
+외화 예치로 얼마나 이자가 발생하나요?,savings,S022,vi
+외화 예금 이자는 얼마인가요?,savings,S022,zh
+외화 예치금의 이자율은 얼마인가요?,savings,S022,ru
+외국인도 면세 저축 플랜에 가입할 수 있나요?,savings,S026,en
+외국인도 세금 면제 저축에 참여할 수 있나요?,savings,S026,vi
+외국인이 면세 저축을 신청할 수 있나요?,savings,S026,zh
+외국인이 이자세 없이 예금을 열 수 있나요?,savings,S026,ru
+해외에서 누군가가 보내준 돈을 어떻게 받을 수 있나요?,remittance,R011,en
+해외에서 자신에게 돈을 보내는 사람들은 그것을 어떻게 받나요?,remittance,R011,vi
+"해외에서 누군가가 저에게 돈을 보내면, 저는 그 돈을 어떻게 받나요?",remittance,R011,zh
+해외에서 저에게 돈을 송금받으려면 어떻게 해야 하나요?,remittance,R011,ru
+원을 베트남 동으로 교환할 수 있나요?,remittance,R015,en
+원을 베트남 동으로 환전할 수 있나요?,remittance,R015,vi
+한국 원을 베트남동으로 교환할 수 있나요?,remittance,R015,zh
+그것들을 베트남 동으로 교환할 수 있나요?,remittance,R015,ru
+국제 환승을 취소할 수 있나요?,remittance,R018,en
+국제 송금 주문을 취소할 수 있나요?,remittance,R018,vi
+해외 송금은 취소될 수 있나요?,remittance,R018,zh
+국제 이동이 취소될 수 있나요?,remittance,R018,ru
+해외로 송금할 때 ARC가 꼭 필요한가요?,remittance,R020,en
+해외로 돈을 이체하려면 외국인 카드가 필요한가요?,remittance,R020,vi
+송금을 위해 외국인 등록증이 필요한가요?,remittance,R020,zh
+해외로 돈을 이체할 때 외국인 신분증이 필요한가요?,remittance,R020,ru
+해외 송금을 위해 주요 은행을 지정해야 하나요?,remittance,R029,en
+국제 송금을 하려면 지정된 거래 은행에 등록해야 하나요?,remittance,R029,vi
+해외 송금을 위해 거래 은행을 지정해야 하나요?,remittance,R029,zh
+해외 이체를 할 때 주요 은행을 선택해야 하나요?,remittance,R029,ru
+대출 이자율은 얼마인가요?,other,O003,en
+대출의 이자율은 얼마인가요?,other,O003,ru
+외국인도 전세예금 대출을 받을 수 있나요?,other,O004,en
+외국인이 전세집을 임대하기 위해 보증금을 빌릴 수 있나요?,other,O004,vi
+외국인도 전액 임대 대출을 신청할 수 있나요?,other,O004,zh
+외국인이 청세(chongse) 예치금으로 대출을 받을 수 있나요?,other,O004,ru
+외국인도 민간 의료 보험을 받을 수 있나요?,other,O010,en
+외국인도 건강 보험을 가입할 수 있나요?,other,O010,vi
+외국인이 실제 손실 의료 보험을 가입할 수 있나요?,other,O010,zh
+외국인도 개인 건강 보험을 가입할 수 있나요?,other,O010,ru
+펀드에 투자하고 싶습니다.,other,O013,en
+펀드 증서를 사고 싶어요.,other,O013,vi
+저는 자금을 사고 싶습니다.,other,O013,zh
+저는 그 펀드에 투자하고 싶습니다.,other,O013,ru
+근처에 좋은 식당 추천해주실 수 있나요?,other,O024,en
+근처에서 좋은 식당을 추천해 주세요.,other,O024,vi
+근처 좋은 레스토랑 추천해 주세요,other,O024,zh
+근처에 좋은 식당을 추천해 주세요.,other,O024,ru
+오늘 날씨는 어때?,other,O025,en
+오늘 날씨는 어때요?,other,O025,ru
+출국 보장 보험은 어떻게 청구하나요?,other,O030,en
+만료된 퇴거 보험을 어떻게 받나요?,other,O030,vi
+해외로 나가기 위해 성숙 보험을 청구하는 방법은?,other,O030,zh
+귀국 시 보험금을 어떻게 받을 수 있나요?,other,O030,ru
+안녕하세요!,other,O037,en
+여권만 가지고 은행 계좌 개설이 가능한가요?,account,A002,ko
+외국인도 모바일 뱅킹 앱 가입할 수 있어요?,account,A008,ko
+한도제한계좌 해제하려면 뭐가 필요해요?,account,A014,ko
+외국인등록증 기간이 만료되면 계좌가 정지되나요?,account,A015,ko
+계좌 개설할 때 주소 증명이 필요한가요?,account,A018,ko
+OTP는 어디서 발급받아요?,account,A020,ko
+계좌 개설 신청이 거절됐는데 이유가 뭘까요?,account,A023,ko
+ATM에서 체크카드로 돈 찾을 때 수수료 있어요?,account,A028,ko
+적금은 최소 얼마부터 넣을 수 있나요?,savings,S005,ko
+예금 이자에도 세금 붙나요?,savings,S011,ko
+외국인 근로자 우대 금리 상품이 있나요?,savings,S012,ko
+앱으로 적금 가입할 수 있어요?,savings,S015,ko
+외국인도 예금자보호 받을 수 있나요?,savings,S016,ko
+외화예금 이자는 얼마예요?,savings,S022,ko
+비과세 적금 외국인도 가입돼요?,savings,S026,ko
+해외에서 저한테 돈을 보내면 어떻게 받아요?,remittance,R011,ko
+원화를 베트남 동으로 바꿀 수 있어요?,remittance,R015,ko
+해외송금 취소할 수 있나요?,remittance,R018,ko
+송금할 때 외국인등록증 필요해요?,remittance,R020,ko
+해외송금 거래 은행을 지정해야 하나요?,remittance,R029,ko
+대출 금리 얼마예요?,other,O003,ko
+전세자금대출 외국인도 받을 수 있나요?,other,O004,ko
+실손보험 외국인도 들 수 있어요?,other,O010,ko
+펀드 가입하고 싶어요,other,O013,ko
+근처 맛집 추천해 주세요,other,O024,ko
+오늘 날씨 어때요?,other,O025,ko
+출국만기보험은 어떻게 받아요?,other,O030,ko
+안녕하세요,other,O037,ko

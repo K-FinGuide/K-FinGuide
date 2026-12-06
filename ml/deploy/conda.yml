@@ -1,0 +1,6 @@
+dependencies:
+  - python=3.10
+  - pip:
+      - scikit-learn==1.7.2
+      - joblib
+      - azureml-inference-server-http
