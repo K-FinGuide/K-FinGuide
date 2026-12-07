@@ -173,6 +173,7 @@
   let toastTimer = null;
   let isSending = false;
   let backendLanguages = [];
+  let conversationGeneration = 0;
 
   function languageCode() {
     return ui.language.value === "auto" ? "ko" : (TEXT[ui.language.value] ? ui.language.value : "en");
@@ -427,6 +428,7 @@
       return;
     }
     if (isSending) return;
+    const generation = conversationGeneration;
     appendUserMessage(clean);
     ui.input.value = "";
     ui.count.textContent = "0 / 1000";
@@ -444,13 +446,17 @@
     try {
       const response = await api("/api/chat", { method: "POST", body: JSON.stringify(payload) });
       loading.remove();
+      if (generation !== conversationGeneration) return;
       renderAssistant(response);
     } catch (error) {
       loading.remove();
+      if (generation !== conversationGeneration) return;
       renderAssistant({ answer: error.message || tr("requestFailed"), status: "error" });
     } finally {
-      setBusy(false);
-      ui.input.focus();
+      if (generation === conversationGeneration) {
+        setBusy(false);
+        ui.input.focus();
+      }
     }
   }
 
@@ -484,8 +490,10 @@
   }
 
   async function loadHistory() {
+    const generation = conversationGeneration;
     try {
       const data = await api("/api/history");
+      if (generation !== conversationGeneration) return;
       (Array.isArray(data.turns) ? data.turns : []).forEach(renderTurn);
       if (ui.messages.childElementCount) ui.welcome.hidden = true;
     } catch (_) {
@@ -621,6 +629,7 @@
   }
 
   function startNewChat() {
+    conversationGeneration += 1;
     ui.messages.replaceChildren();
     ui.welcome.hidden = false;
     ui.input.value = "";
@@ -629,6 +638,7 @@
     ui.reportDetail.value = "";
     ui.summaryBody.replaceChildren();
     lastAnswerId = null;
+    setBusy(false);
     [ui.contentDialog, ui.summaryDialog, ui.reportDialog].forEach((dialog) => {
       if (dialog.open) dialog.close();
     });
