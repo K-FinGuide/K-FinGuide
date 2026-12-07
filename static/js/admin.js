@@ -205,7 +205,7 @@
       setNotice("관리자 데이터가 연결되었습니다. 질문·신고는 백엔드가 저장한 마스킹 결과를 표시합니다.", "success");
     } catch (error) {
       if (error.status === 401) {
-        setNotice("관리자 인증이 필요합니다. 이 화면은 비밀 키를 저장하지 않습니다. 배포 서버에서 관리자 로그인 세션 또는 서버 측 프록시가 /api/admin 요청에 인증을 연결해야 합니다.", "warning");
+        window.location.assign("/admin/login");
       } else {
         setNotice(`${error.message} Flask 서버가 실행 중인지, 같은 주소에서 /api/admin 경로에 접근할 수 있는지 확인해 주세요.`, "warning");
       }
