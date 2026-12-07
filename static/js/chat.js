@@ -131,7 +131,35 @@
     "zh-Hans": ["开银行账户需要什么文件？", "如何向海外汇款？", "储蓄和定期存款有什么区别？"],
     vi: ["Tôi cần giấy tờ gì để mở tài khoản ngân hàng?", "Làm thế nào để chuyển tiền ra nước ngoài?", "Tiền tiết kiệm và tiền gửi có gì khác nhau?"],
     ru: ["Какие документы нужны для открытия банковского счёта?", "Как перевести деньги за границу?", "Чем отличаются накопительный и срочный вклад?"],
+  };  const GUIDE_SUMMARIES = {
+    ko: {
+      "arrival-guide": "입국 직후에는 계좌 개설에 필요한 신분증과 체류·거주 관련 서류를 먼저 확인하세요.",
+      "account-use": "급여 수령, 월세·공과금 납부, 카드 결제나 송금이 필요할 때 계좌를 이용하면 편리합니다.",
+      "remittance-comparison": "해외송금 전 수수료, 적용 환율, 수취 수수료와 도착 시간을 함께 비교하세요.",
+    },
+    en: {
+      "arrival-guide": "After arriving, first check which identity and residence documents are needed to open an account.",
+      "account-use": "An account is useful for receiving salary, paying rent or bills, using a debit card, and sending money.",
+      "remittance-comparison": "Before sending money abroad, compare transfer fees, exchange rates, receiving fees, and delivery times.",
+    },
+    "zh-Hans": {
+      "arrival-guide": "抵达韩国后，请先确认开户所需的身份证明、居留和住址材料。",
+      "account-use": "收工资、支付房租和账单、刷卡或汇款时，银行账户会很方便。",
+      "remittance-comparison": "汇款前请比较手续费、适用汇率、收款手续费和到账时间。",
+    },
+    vi: {
+      "arrival-guide": "Sau khi đến Hàn Quốc, hãy kiểm tra giấy tờ tùy thân, cư trú và địa chỉ cần để mở tài khoản.",
+      "account-use": "Tài khoản hữu ích để nhận lương, trả tiền thuê nhà hoặc hóa đơn, thanh toán thẻ và chuyển tiền.",
+      "remittance-comparison": "Trước khi chuyển tiền quốc tế, hãy so sánh phí chuyển, tỷ giá, phí nhận và thời gian nhận tiền.",
+    },
+    ru: {
+      "arrival-guide": "После приезда сначала уточните, какие документы, подтверждающие личность, статус пребывания и адрес, нужны для счёта.",
+      "account-use": "Счёт удобен для получения зарплаты, оплаты аренды и счетов, покупок картой и переводов.",
+      "remittance-comparison": "Перед переводом за границу сравните комиссию, курс, плату за получение и срок зачисления.",
+    },
   };
+
+
 
   const el = (id) => document.getElementById(id);
   const ui = {
@@ -174,7 +202,11 @@
     if (autoOption) autoOption.textContent = dictionary.auto;
     document.querySelectorAll(".suggestion").forEach((button, index) => {
       button.dataset.question = (SUGGESTIONS[code] || SUGGESTIONS.en)[index];
+    });    document.querySelectorAll("[data-guide-summary]").forEach((node) => {
+      node.textContent = GUIDE_SUMMARIES[code]?.[node.dataset.guideSummary]
+        || GUIDE_SUMMARIES.en[node.dataset.guideSummary];
     });
+
     ui.count.textContent = `${ui.input.value.length} / 1000`;
   }
 
@@ -469,7 +501,13 @@
   async function openGuide(kind) {
     const language = ui.language.value === "auto" ? "ko" : ui.language.value;
     ui.contentTitle.textContent = `${tr("guide")} · ${TEXT[languageCode()][kind === "arrival-guide" ? "arrivalGuide" : kind === "account-use" ? "accountUse" : "remittance"] || kind}`;
-    ui.contentBody.replaceChildren();
+    ui.contentBody.replaceChildren();    const summary = document.createElement("p");
+    summary.className = "guide-summary-text";
+    summary.textContent = GUIDE_SUMMARIES[languageCode()]?.[kind] || GUIDE_SUMMARIES.en[kind];
+    ui.contentBody.append(summary);
+    ui.contentDialog.showModal();
+    return;
+
     const loading = document.createElement("p");
     loading.className = "empty-note";
     loading.textContent = tr("loading");
@@ -583,6 +621,21 @@
   }
 
   function startNewChat() {
+    ui.messages.replaceChildren();
+    ui.welcome.hidden = false;
+    ui.input.value = "";
+    ui.input.style.height = "auto";
+    ui.count.textContent = "0 / 1000";
+    ui.reportDetail.value = "";
+    ui.summaryBody.replaceChildren();
+    lastAnswerId = null;
+    [ui.contentDialog, ui.summaryDialog, ui.reportDialog].forEach((dialog) => {
+      if (dialog.open) dialog.close();
+    });
+    document.querySelector(".conversation").scrollTo({ top: 0, behavior: "smooth" });
+    ui.input.focus();
+    return;
+
     ui.input.value = "";
     ui.count.textContent = "0 / 1000";
     ui.input.focus();
