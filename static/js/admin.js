@@ -24,7 +24,14 @@
       credentials: "same-origin",
       cache: "no-store",
       ...options,
-      headers: { Accept: "application/json", ...(options.body ? { "Content-Type": "application/json" } : {}), ...(options.headers || {}) },
+      headers: {
+        Accept: "application/json",
+        ...(options.body ? {
+          "Content-Type": "application/json",
+          "X-CSRF-Token": document.querySelector('meta[name="csrf-token"]')?.content || "",
+        } : {}),
+        ...(options.headers || {}),
+      },
     });
     let data = {};
     try { data = await response.json(); } catch (_) { /* API may return an empty body. */ }
